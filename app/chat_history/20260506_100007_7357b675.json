@@ -1,0 +1,64 @@
+{
+  "session_id": "20260506_100007_7357b675",
+  "created_at": "2026-05-06T10:00:20",
+  "updated_at": "2026-05-06T10:01:37",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "phân loại kết quả rèn luyện",
+      "created_at": "2026-05-06T10:00:20"
+    },
+    {
+      "role": "assistant",
+      "content": "Phân loại kết quả rèn luyện được quy định như sau:\n\n1. **Đối với hệ Đại học**:\n   - Từ 90 đến dưới 100 điểm: Đạt loại Xuất sắc.\n   - Từ 80 đến dưới 90 điểm: Đạt loại Tốt.\n   - Từ 65 đến dưới 80 điểm: Đạt loại Khá.\n   - Từ 50 đến dưới 65 điểm: Đạt loại Trung bình.\n   - Từ 35 đến dưới 50 điểm: Đạt loại Yếu.\n   - Dưới 35 điểm: Đạt loại Kém.\n\n2. **Đối với hệ Cao đẳng**:\n   - Từ 90 đến dưới 100 điểm: Đạt loại Xuất sắc.\n   - Từ 80 đến dưới 90 điểm: Đạt loại Tốt.\n   - Từ 70 đến dưới 80 điểm: Đạt loại Khá.\n   - Từ 50 đến dưới 70 điểm: Đạt loại Trung bình.\n   - Dưới 50 điểm: Đạt loại Yếu.\n\nTrong trường hợp sinh viên bị kỷ luật, quy định về phân loại kết quả rèn luyện cũng được quy định như sau:\n\n1. Sinh viên bị kỷ luật mức khiển trách: Không vượt quá loại khá.\n2. Sinh viên bị kỷ luật mức cảnh cáo: Không vượt quá loại trung bình.\n3. Sinh viên bị kỷ luật mức đình chỉ học tập: Không được đánh giá trong thời gian bị đình chỉ.\n4. Sinh viên bị kỷ luật buộc thôi học: Không được đánh giá kết quả rèn luyện.\n5. Sinh viên nghỉ học tạm thời được bảo lưu kết quả rèn luyện: Được đánh giá điểm rèn luyện khi tiếp tục trở lại học tập theo quy định.",
+      "created_at": "2026-05-06T10:00:53",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_30",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn l"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_32",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gia"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: II, Điểm rèn luyện: Hệ Cao đẳng. - TT: 1, Điểm rèn luyện: Từ 90 đến 100 điểm, Phân loại RL: Đạt loại Xuất sắc. - TT: 2, Điểm rèn luyện: Từ 80 đến dưới 90 điểm,"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Phân loại học bổng KKHT",
+      "created_at": "2026-05-06T10:01:29"
+    },
+    {
+      "role": "assistant",
+      "content": "Học bổng KKHT được phân loại thành 3 loại dựa trên các tiêu chí sau:\n\n1. **Loại Xuất sắc**:\n   - Tiêu chí: Điểm TBC học tập từ 3,60 đến 4,00 hoặc đạt điểm rèn luyện loại Xuất sắc.\n   - Xếp loại học bổng: Đạt điểm từ 3,20 đến 3,59 hoặc đạt điểm rèn luyện loại Tốt trở lên.\n\n2. **Loại Giỏi**:\n   - Tiêu chí: Điểm TBC học tập từ 3,20 đến 3,59 hoặc đạt điểm rèn luyện loại Khá trở lên.\n   - Xếp loại học bổng: Đạt điểm từ 2,50 đến 3,19.\n\nGiá trị học bổng cho mỗi loại học bổng là:\n- Loại Giỏi: Bằng mức học phí của ngành học/tín chỉ nhân với số tín chỉ bình quân của mỗi học kỳ trong cả khóa học, hệ số 1,2.\n- Loại Xuất sắc: Bằng mức học phí của ngành học/tín chỉ nhân với số tín chỉ bình quân của mỗi học kỳ trong cả khóa học, hệ số 1,4.\n\nMức học bổng này tùy thuộc vào phương thức thu học phí của Nhà trường, nếu thu học phí theo tín chỉ thì tính như trên, nếu thu học phí theo tháng thì học bổng cấp cho sinh viên cũng theo từng tháng và mức học bổng 1 tháng phải tương ứng với mức học phí 1 tháng thu của sinh viên.",
+      "created_at": "2026-05-06T10:01:37",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_16",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyế"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho t"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_19",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 2, Học bổng loại: Loại Giỏi, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức h"
+        ]
+      ]
+    }
+  ]
+}

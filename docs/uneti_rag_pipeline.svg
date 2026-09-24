@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1128" viewBox="0 0 2000 1128">
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 12 6 L 0 12 z" fill="#ffffff"/>
+    </marker>
+    <style>
+      .bg { fill: #073755; }
+      .panel { fill: none; stroke: #a9c7da; stroke-width: 2; stroke-dasharray: 12 16; }
+      .box { fill: #075c92; stroke: none; }
+      .smallbox { fill: #075c92; stroke: none; }
+      .outline { fill: none; stroke: #ffffff; stroke-width: 2.2; }
+      .arrow { stroke: #ffffff; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .thin { stroke: #ffffff; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .line { stroke: #ffffff; stroke-width: 3; fill: none; }
+      .cyan { fill: #54bdf8; }
+      .white { fill: #ffffff; }
+      .muted { fill: #a9c7da; }
+      .title { font-family: Arial, Helvetica, sans-serif; font-size: 38px; font-weight: 700; fill: #ffffff; }
+      .label { font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: 700; fill: #ffffff; }
+      .text { font-family: Arial, Helvetica, sans-serif; font-size: 27px; fill: #ffffff; }
+      .note { font-family: Arial, Helvetica, sans-serif; font-size: 28px; fill: #54bdf8; }
+      .tiny { font-family: Arial, Helvetica, sans-serif; font-size: 22px; fill: #ffffff; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="2000" height="1128"/>
+
+  <!-- Indexing area -->
+  <rect class="panel" x="52" y="37" width="1896" height="248" rx="34"/>
+  <text class="title" x="97" y="170">Indexing</text>
+
+  <rect class="box" x="290" y="92" width="430" height="128" rx="16"/>
+  <text class="label" x="320" y="168">PDF Documents</text>
+  <rect class="outline" x="545" y="125" width="72" height="82" rx="8"/>
+  <rect class="outline" x="560" y="108" width="72" height="82" rx="8"/>
+  <line class="line" x1="565" y1="146" x2="585" y2="146"/>
+  <line class="line" x1="565" y1="166" x2="604" y2="166"/>
+  <line class="line" x1="565" y1="185" x2="604" y2="185"/>
+
+  <text class="note" x="739" y="122">Extract</text>
+  <text class="tiny" x="735" y="190">Docling / Gemini Vision</text>
+  <line class="arrow" x1="730" y1="156" x2="864" y2="156"/>
+
+  <rect class="box" x="890" y="92" width="430" height="128" rx="16"/>
+  <text class="label" x="918" y="168">Markdown</text>
+  <rect class="cyan" x="1110" y="112" width="185" height="15"/>
+  <rect class="cyan" x="1110" y="137" width="185" height="15"/>
+  <rect class="cyan" x="1110" y="162" width="210" height="15"/>
+  <rect class="cyan" x="1110" y="187" width="170" height="15"/>
+
+  <text class="note" x="1342" y="122">Chunking</text>
+  <line class="arrow" x1="1320" y1="156" x2="1495" y2="156"/>
+
+  <rect class="box" x="1518" y="92" width="300" height="128" rx="16"/>
+  <text class="label" x="1548" y="168">JSON Chunks</text>
+  <rect class="cyan" x="1708" y="112" width="70" height="15"/>
+  <rect class="cyan" x="1708" y="137" width="85" height="15"/>
+  <rect class="cyan" x="1708" y="162" width="62" height="15"/>
+  <rect class="cyan" x="1708" y="187" width="95" height="15"/>
+
+  <!-- Embedding model icon -->
+  <text class="label" x="704" y="491" text-anchor="middle">Embedding</text>
+  <text class="label" x="704" y="526" text-anchor="middle">Model</text>
+  <circle class="white" cx="684" cy="596" r="11"/>
+  <circle class="white" cx="747" cy="578" r="11"/>
+  <circle class="white" cx="799" cy="598" r="11"/>
+  <circle class="white" cx="846" cy="629" r="11"/>
+  <circle class="white" cx="747" cy="613" r="11"/>
+  <circle class="white" cx="747" cy="650" r="11"/>
+  <circle class="white" cx="799" cy="667" r="11"/>
+  <circle class="white" cx="684" cy="667" r="11"/>
+  <g stroke="#39a4e0" stroke-width="2">
+    <line x1="684" y1="596" x2="747" y2="578"/><line x1="684" y1="596" x2="747" y2="613"/><line x1="684" y1="596" x2="747" y2="650"/>
+    <line x1="747" y1="578" x2="799" y2="598"/><line x1="747" y1="578" x2="799" y2="667"/>
+    <line x1="747" y1="613" x2="799" y2="598"/><line x1="747" y1="613" x2="799" y2="667"/>
+    <line x1="747" y1="650" x2="799" y2="598"/><line x1="747" y1="650" x2="799" y2="667"/>
+    <line x1="799" y1="598" x2="846" y2="629"/><line x1="799" y1="667" x2="846" y2="629"/>
+    <line x1="684" y1="667" x2="747" y2="578"/><line x1="684" y1="667" x2="747" y2="650"/>
+  </g>
+
+  <!-- Vector store panel -->
+  <rect class="panel" x="1406" y="285" width="542" height="507" rx="28"/>
+  <text class="label" x="1914" y="760" transform="rotate(-90 1914 760)">Chroma Vector Store</text>
+
+  <line class="arrow" x1="1668" y1="220" x2="1668" y2="338"/>
+  <text class="note" x="1748" y="294">Embed + Index</text>
+
+  <rect class="box" x="1532" y="340" width="298" height="132" rx="14"/>
+  <rect class="cyan" x="1572" y="360" width="44" height="44"/>
+  <rect class="cyan" x="1617" y="360" width="44" height="44"/>
+  <rect class="cyan" x="1662" y="360" width="44" height="44"/>
+  <rect class="cyan" x="1707" y="360" width="44" height="44"/>
+  <rect class="cyan" x="1752" y="360" width="40" height="44"/>
+  <rect class="cyan" x="1572" y="412" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1617" y="412" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1662" y="412" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1707" y="412" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1752" y="412" width="40" height="44" opacity=".65"/>
+  <g stroke="#ffffff" stroke-width="2">
+    <line x1="1572" y1="360" x2="1792" y2="360"/><line x1="1572" y1="404" x2="1792" y2="404"/><line x1="1572" y1="412" x2="1792" y2="412"/><line x1="1572" y1="456" x2="1792" y2="456"/>
+    <line x1="1572" y1="360" x2="1572" y2="456"/><line x1="1616" y1="360" x2="1616" y2="456"/><line x1="1661" y1="360" x2="1661" y2="456"/><line x1="1706" y1="360" x2="1706" y2="456"/><line x1="1751" y1="360" x2="1751" y2="456"/><line x1="1792" y1="360" x2="1792" y2="456"/>
+  </g>
+
+  <text class="note" x="1758" y="515">Dense Search</text>
+  <line class="arrow" x1="1681" y1="472" x2="1681" y2="548"/>
+
+  <path class="outline" d="M1565,550 L1798,550 C1830,550 1830,702 1798,702 L1565,702 C1533,702 1533,550 1565,550"/>
+  <ellipse class="outline" cx="1798" cy="626" rx="32" ry="76"/>
+  <text class="text" x="1558" y="596">Chunk 1</text>
+  <text class="text" x="1660" y="640">Chunk 2</text>
+  <text class="text" x="1558" y="678">Chunk 3</text>
+  <text class="note" x="1765" y="760">Retrieve</text>
+
+  <!-- Runtime flow -->
+  <rect class="smallbox" x="68" y="552" width="190" height="152" rx="14"/>
+  <text class="label" x="163" y="637" text-anchor="middle">User</text>
+
+  <line class="arrow" x1="258" y1="628" x2="350" y2="628"/>
+  <rect class="smallbox" x="352" y="552" width="190" height="152" rx="14"/>
+  <text class="label" x="447" y="637" text-anchor="middle">Query</text>
+
+  <line class="arrow" x1="542" y1="628" x2="670" y2="628"/>
+  <text class="note" x="566" y="594">Rewrite</text>
+
+  <line class="arrow" x1="872" y1="629" x2="1064" y2="629"/>
+  <text class="note" x="890" y="596">Vectorize</text>
+
+  <rect class="box" x="1064" y="565" width="305" height="132" rx="14"/>
+  <rect class="cyan" x="1106" y="584" width="44" height="44"/>
+  <rect class="cyan" x="1151" y="584" width="44" height="44"/>
+  <rect class="cyan" x="1196" y="584" width="44" height="44"/>
+  <rect class="cyan" x="1241" y="584" width="44" height="44"/>
+  <rect class="cyan" x="1286" y="584" width="40" height="44"/>
+  <rect class="cyan" x="1106" y="636" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1151" y="636" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1196" y="636" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1241" y="636" width="44" height="44" opacity=".65"/>
+  <rect class="cyan" x="1286" y="636" width="40" height="44" opacity=".65"/>
+  <g stroke="#ffffff" stroke-width="2">
+    <line x1="1106" y1="584" x2="1326" y2="584"/><line x1="1106" y1="628" x2="1326" y2="628"/><line x1="1106" y1="636" x2="1326" y2="636"/><line x1="1106" y1="680" x2="1326" y2="680"/>
+    <line x1="1106" y1="584" x2="1106" y2="680"/><line x1="1150" y1="584" x2="1150" y2="680"/><line x1="1195" y1="584" x2="1195" y2="680"/><line x1="1240" y1="584" x2="1240" y2="680"/><line x1="1285" y1="584" x2="1285" y2="680"/><line x1="1326" y1="584" x2="1326" y2="680"/>
+  </g>
+
+  <line class="arrow" x1="1369" y1="628" x2="1537" y2="628"/>
+  <text class="note" x="1396" y="594">Search</text>
+
+  <line class="arrow" x1="1681" y1="702" x2="1681" y2="833"/>
+
+  <!-- Augment prompt -->
+  <rect class="outline" x="1398" y="833" width="550" height="202" rx="14"/>
+  <rect class="smallbox" x="1436" y="858" width="162" height="152" rx="14"/>
+  <text class="text" x="1517" y="945" text-anchor="middle">Query</text>
+  <text class="text" x="1624" y="878">Relevant</text>
+  <text class="text" x="1624" y="916">Contexts</text>
+  <text class="text" x="1782" y="947">Prompt</text>
+  <rect class="cyan" x="1734" y="972" width="142" height="6"/>
+  <rect class="cyan" x="1734" y="988" width="172" height="6"/>
+  <rect class="cyan" x="1734" y="1004" width="192" height="6"/>
+  <text class="label" x="1668" y="1083" text-anchor="middle">Augment</text>
+
+  <path class="thin" d="M447,704 L447,852 L1418,852"/>
+
+  <rect class="smallbox" x="730" y="892" width="190" height="152" rx="14"/>
+  <text class="label" x="825" y="981" text-anchor="middle">LLM</text>
+  <text class="tiny" x="744" y="1020">Qwen / Gemini</text>
+
+  <line class="arrow" x1="1398" y1="968" x2="921" y2="968"/>
+  <text class="note" x="1135" y="940">Generate</text>
+
+  <line class="arrow" x1="730" y1="968" x2="258" y2="968"/>
+  <rect class="smallbox" x="68" y="892" width="190" height="152" rx="14"/>
+  <text class="label" x="163" y="979" text-anchor="middle">Response</text>
+
+  <line class="arrow" x1="163" y1="892" x2="163" y2="706"/>
+
+  <!-- BM25 side path -->
+  <line class="thin" x1="1818" y1="156" x2="1880" y2="156"/>
+  <line class="thin" x1="1880" y1="156" x2="1880" y2="628"/>
+  <line class="thin" x1="1880" y1="628" x2="1832" y2="628"/>
+  <text class="note" x="1835" y="247" transform="rotate(90 1835 247)">BM25 index</text>
+
+  <!-- Labels -->
+  <text class="label" x="61" y="64" opacity="0">.</text>
+  <text class="tiny" x="1038" y="742">Hybrid Retrieval: BM25 + Dense + RRF + CrossEncoder</text>
+  <text class="tiny" x="73" y="1084">Streamlit UI saves chat history and shows cited chunks</text>
+</svg>

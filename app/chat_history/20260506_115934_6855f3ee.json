@@ -1,0 +1,225 @@
+{
+  "session_id": "20260506_115934_6855f3ee",
+  "created_at": "2026-05-06T11:59:37",
+  "updated_at": "2026-05-06T12:01:25",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Quy trình xét học bổng KKHT",
+      "created_at": "2026-05-06T11:59:37"
+    },
+    {
+      "role": "assistant",
+      "content": "Để xét học bổng KKHT, quy trình chính gồm các bước sau:\n\n1. **Phòng Công tác Sinh viên**: \n   - Đầu mối triển khai việc xét học bổng dựa trên kết quả học tập và rèn luyện của sinh viên.\n   - Tổng hợp danh sách sinh viên các lớp được xét học bổng và trình Hiệu trưởng (hoặc phó Hiệu trưởng được ủy quyền) ký Quyết định cấp học bổng.\n\n2. **Công bố Quyết định và Danh sách**:\n   - Công bố Quyết định cấp học bổng KKHT và Danh sách sinh viên đạt học bổng KKHT trên Website của Nhà trường.\n\n3. **Phòng Tài chính Kế toán**:\n   - Xác định quỹ học bổng KKHT dựa trên nguồn thu học phí hàng năm trình Hiệu trưởng (hoặc Phó Hiệu trưởng được ủy quyền) phê duyệt.\n   - Thực hiện việc chi trả học bổng cho sinh viên theo Quyết định cấp học bổng và Danh sách sinh viên đạt học bổng KKHT.\n\n4. **Sinh viên và Ban cán sự lớp**:\n   - Phản ánh kịp thời các ý kiến thắc mắc về Phòng CTSV để được giải đáp.\n\n5. **Phòng Đào tạo**:\n   - Chấp nhận và xác nhận điểm học tập của sinh viên trên hệ thống phần mềm quản lý đào tạo Nhà trường.\n\n6. **Trung tâm Khảo thí**:\n   - Chịu trách nhiệm về điểm thi của sinh viên trên hệ thống phần mềm quản lý đào tạo của Nhà trường.\n   - Thông báo và cung cấp danh sách sinh viên vi phạm quy chế thi, kiểm tra để Phòng Công tác Sinh viên tổng hợp báo cáo Hội đồng xét cấp học bổng.\n\n7. **Cố vấn học tập**:\n   - Sau 2 tuần kể từ khi tổ chức xét điểm rèn luyện của sinh viên, ký xác nhận kết quả điểm rèn luyện theo danh sách sinh viên từng lớp và nhập điểm rèn luyện của từng sinh viên vào phần mềm để làm căn cứ xét học bổng.\n   - Nhắc nhở sinh viên kiểm tra các thông tin về điểm học tập và rèn luyện của mình và phản hồi lại Phòng Đào tạo và Phòng Công tác Sinh viên.\n\n8. **Trưởng các Khoa chuyên môn (hoặc Phó khoa được Trưởng khoa ủy quyền)**",
+      "created_at": "2026-05-06T12:00:14",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_21",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] - Căn cứ vào kết quả học tập và rèn luyện của sinh viên đủ điều kiện đưa vào xét cấp học bổng, Phòng Công tác Sinh viê"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_20",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] 4. Đối với Trung tâm Khảo thí: - Chịu trách nhiệm về điểm thi của sinh viên trên hệ thống phần mềm quản lý đào tạo của"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_19",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] - Xây dựng hình thức thanh tra, kiểm tra để theo dõi, đánh giá kết quả, hiệu quả hoạt động của công tác xét cấp học bổ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_22",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] 8. Đối với Sinh viên và Ban cán sự lớp: - Phản ánh kịp thời các ý kiến thắc mắc về Phòng CTSV để được giải đáp. - Báo "
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_18",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] ## 3. Quỹ học bổng khuyến khích học tập:   Quỹ học bổng khuyến khích học tập được bố trí tối thiểu bằng 8% nguồn thu h"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Quy đổi điểm TOEIC K17 (điểm 300)",
+      "created_at": "2026-05-06T12:00:37"
+    },
+    {
+      "role": "assistant",
+      "content": "Đối với điểm TOEIC Placement Test Online 300, sinh viên theo học từ Khóa 17 trở về sau sẽ được quy đổi như sau:\n\n- Học phần Tiếng Anh bắt buộc thứ 2: 5,0\n- Học phần Tiếng Anh bắt buộc thứ 3: 2,0",
+      "created_at": "2026-05-06T12:00:40",
+      "sources": [
+        [
+          "qd-853-2592023-20240826115209-e_chunk_50",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] ## Phụ lục 3b   Bảng quy đổi điểm TOEIC Placement Test Online sang điểm thi hết học phần Áp dụng cho sinh viên theo học trình độ đại học từ Khóa 17 trở về sau (Ban hành kèm theo Quyết định số 853/QĐ-ĐHKTKTCN ngày 25/9/2023 của "
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_48",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3a] - Điểm TOEIC Placement Test Online: 325, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 2): 6,0, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 3): 3,0. - Điểm TOEIC Placement"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_53",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] - Điểm TOEIC Placement Test Online: 350, Học phần Tiếng Anh bắt buộc thứ 2: 4,0, Học phần Tiếng Anh bắt buộc thứ 3: 1,0. - Điểm TOEIC Placement Test Online: 335, Học phần Tiếng Anh bắt buộc thứ 2: 3,5, Học phần Tiếng Anh bắt bu"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_46",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3a] ## Phụ lục 3a   Bảng quy đổi điểm TOEIC Placement Test Online sang điểm thi hết học phần Áp dụng cho sinh viên theo học trình độ đại học từ Khóa 14 đến Khóa 16 (Ban hành kèm theo Quyết định số 853 /QĐ-ĐHKTKTCN ngày 25 / 9 /2023"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_47",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3a] - Điểm TOEIC Placement Test Online: 425, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 2): 10, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 3): 7,0. - Điểm TOEIC Placement "
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_51",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] - Điểm TOEIC Placement Test Online: 525, Học phần Tiếng Anh bắt buộc thứ 2: 10, Học phần Tiếng Anh bắt buộc thứ 3: 8,0. - Điểm TOEIC Placement Test Online: 510, Học phần Tiếng Anh bắt buộc thứ 2: 10, Học phần Tiếng Anh bắt buộc"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_49",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3a] - Điểm TOEIC Placement Test Online: 225, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 2): 2,0, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 3): 0. - Điểm TOEIC Placement T"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_52",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] - Điểm TOEIC Placement Test Online: 435, Học phần Tiếng Anh bắt buộc thứ 2: 7,5, Học phần Tiếng Anh bắt buộc thứ 3: 4,5. - Điểm TOEIC Placement Test Online: 425, Học phần Tiếng Anh bắt buộc thứ 2: 7,0, Học phần Tiếng Anh bắt bu"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_54",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] - Điểm TOEIC Placement Test Online: 225, Học phần Tiếng Anh bắt buộc thứ 2: 0,5, Học phần Tiếng Anh bắt buộc thứ 3: 0. - Điểm TOEIC Placement Test Online: 200, Học phần Tiếng Anh bắt buộc thứ 2: 0, Học phần Tiếng Anh bắt buộc t"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Phân loại kết quả rèn luyện",
+      "created_at": "2026-05-06T12:00:50"
+    },
+    {
+      "role": "assistant",
+      "content": "Để phân loại kết quả rèn luyện cho điểm TOEIC là 300, chúng ta cần xem xét quy định về điểm TOEIC trong tài liệu tham khảo:\n\n- Tài liệu Số 1 không có quy định cụ thể về điểm TOEIC.\n\n- Tài liệu Số 2 không có quy định về điểm TOEIC.\n\nVì vậy, dựa trên thông tin có sẵn, tôi không thể xác định chính xác phân loại kết quả rèn luyện cho điểm TOEIC là 300. \n\nTôi khuyên bạn nên kiểm tra lại quy định cụ thể về điểm TOEIC trong tài liệu tham khảo chính thức của trường, hoặc liên hệ với Ban Quản lý Học vụ để có thông tin chính xác nhất.",
+      "created_at": "2026-05-06T12:00:54",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_28",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: 3, Điểm rèn luyện: Từ 70 đến dưới 80 điểm, Phân loại RL: Đạt loại Khá. - TT: 4, Điểm rèn luyện: Từ 50 đến dưới 70 điểm, Phân loại RL: Đạt loại Trung bình. - TT: 5, Điểm r"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_27",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn luyện:   [DỮ"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_29",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gian sinh viên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_30",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 6. Đối với sinh viên khuyết tật, tàn tật, mồ côi cả cha lẫn mẹ hoặc hoàn cảnh gia đình đặc biệt khó khăn có xác nhận của địa phương theo quy định đối với những hoạt động rèn luyện kh"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 9. Đối với sinh viên chuyển trường được sự đồng ý của Hiệu trưởng hai cơ sở giáo dục thì được bảo lưu kết quả rèn luyện ở trường cũ khi học tại Trường mới và tiếp tục được đánh giá k"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Quy trình xét miễn thi",
+      "created_at": "2026-05-06T12:01:09"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại.",
+      "created_at": "2026-05-06T12:01:09",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_32",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 14. Quy trình đánh giá kết quả rèn luyện] ## Điều 14. Quy trình đánh giá kết quả rèn luyện   1. Từng học sinh, sinh viên căn cứ vào kết quả rèn luyện, tự đánh giá theo mức điểm chi tiết do trường quy định trên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_33",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 14. Quy trình đánh giá kết quả rèn luyện] 4. Hội đồng cấp Trường họp xét, thống nhất và trình Hiệu trưởng xem xét và quyết định công nhận kết quả.   Trong vòng 1 tuần sau khi có kết quả công nhận điểm rèn luyệ"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Hiệu lực QD-1228",
+      "created_at": "2026-05-06T12:01:23"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại.",
+      "created_at": "2026-05-06T12:01:25",
+      "sources": [
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_23",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] 2. Thủ tục xét miễn học, miễn thi và chuyển điểm quy đổi - a. Sinh viên thỏa mãn các điều kiện về miễn học, miễn thi thực hiện các thủ tục sau: - N"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_41",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT SỐ CHỨNG CHỈ NGOẠI NGỮ TƯƠNG ĐƯƠNG THEO KHUNG THAM CHIẾU CHÂU ÂU (để xét miễn học miễn thi và xét chuẩn đầu ra môn tiếng Anh)] - Khung NLNN VIỆT NAM: Bậc 3 (B1), TOEFL "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_40",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT SỐ CHỨNG CHỈ NGOẠI NGỮ TƯƠNG ĐƯƠNG THEO KHUNG THAM CHIẾU CHÂU ÂU (để xét miễn học miễn thi và xét chuẩn đầu ra môn tiếng Anh)] - Khung NLNN VIỆT NAM: Bậc 4 (B2), TOEFL "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_38",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT SỐ CHỨNG CHỈ NGOẠI NGỮ TƯƠNG ĐƯƠNG THEO KHUNG THAM CHIẾU CHÂU ÂU (để xét miễn học miễn thi và xét chuẩn đầu ra môn tiếng Anh)] - Khung NLNN VIỆT NAM: Bậc 6 (C2), TOEFL "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_42",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT SỐ CHỨNG CHỈ NGOẠI NGỮ TƯƠNG ĐƯƠNG THEO KHUNG THAM CHIẾU CHÂU ÂU (để xét miễn học miễn thi và xét chuẩn đầu ra môn tiếng Anh)] - Khung NLNN VIỆT NAM: Bậc 2 (A2), TOEFL "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_22",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] ## 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi   Sinh viên thỏa mãn một trong các điều kiện sau đây, khi có đơn đề nghị, sẽ được xem"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_39",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT SỐ CHỨNG CHỈ NGOẠI NGỮ TƯƠNG ĐƯƠNG THEO KHUNG THAM CHIẾU CHÂU ÂU (để xét miễn học miễn thi và xét chuẩn đầu ra môn tiếng Anh)] - Khung NLNN VIỆT NAM: Bậc 5 (C1), TOEFL "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_37",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT SỐ CHỨNG CHỈ NGOẠI NGỮ TƯƠNG ĐƯƠNG THEO KHUNG THAM CHIẾU CHÂU ÂU (để xét miễn học miễn thi và xét chuẩn đầu ra môn tiếng Anh)] ## PHỤ LỤC 1: BẢNG THAM CHIẾU QUY ĐỔI MỘT"
+        ]
+      ]
+    }
+  ]
+}

@@ -258,6 +258,21 @@ source/ragas_evaluation_details.csv
 source/ragas_evaluation_summary.csv
 ```
 
+### Phân tích lỗi định tính
+
+Sau khi đã có output RAGAS, chạy:
+
+```bash
+python scripts/run_error_analysis.py
+```
+
+Kết quả được lưu tại:
+
+```text
+source/ragas_error_analysis.csv
+source/ragas_error_analysis.md
+```
+
 ## Chạy bằng Docker
 
 ```bash

@@ -1,0 +1,245 @@
+{
+  "session_id": "20260506_115433_7d2b3f0f",
+  "created_at": "2026-05-06T11:55:43",
+  "updated_at": "2026-05-06T11:57:40",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "các loại HHKT",
+      "created_at": "2026-05-06T11:55:43"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại.",
+      "created_at": "2026-05-06T11:56:09",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_4",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC KINH TẾ -KỸ THUẬT CÔNG NGHIỆP] ## HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC KINH TẾ -KỸ THUẬT CÔNG NGHIỆP   Căn cứ Điều lệ Trường Đại học ban hành theo Quyết định số 70/2014/QĐ ngày 10/12/2014 củ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_16",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] ## 2. Mức học bổng KKHT:   Học bổng khuyến khích học tập (HBKKHT) của sinh viên được tính như sau:   - Thu học phí theo số tín chỉ sin"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_13",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học kỳ.] ## Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_5",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: HIỆU TRƯỞNG TRƯỜNG ĐẠI HỌC KINH TẾ -KỸ THUẬT CÔNG NGHIỆP] Căn cứ Quyết định số 686/QĐ -ĐHKTKTCN ngày 10 tháng 10 năm 2018 của Hiệu trưởng về việc ban hành Quy chế đào tạo hệ đại học chính quy theo hệ thống t"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 3, Học bổng loại: Loại Xuất sắc, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức học phí của ngành học/tín c"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "các loại KKHT ",
+      "created_at": "2026-05-06T11:56:16"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại.",
+      "created_at": "2026-05-06T11:56:17",
+      "sources": [
+        [
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e_chunk_13",
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e.md",
+          "[Tài liệu: qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e | Mục: Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng] ## Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng   1.  Văn bản này quy định về quy đổi điểm học phần và chuẩn đầu ra tin học đối với sinh viên tại Trường Đại học Kinh tế - Kỹ "
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_19",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] - Xây dựng hình thức thanh tra, kiểm tra để theo dõi, đánh giá kết quả, hiệu quả hoạt động của công tác xét cấp học bổ"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_25",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 1a] ## Phụ lục 1a   Chương trình tiếng Anh toàn khóa - Áp dụng cho sinh viên đại học chính quy các khóa tuyển sinh từ năm 2022 trở về trước (Khóa 14 đến Khóa 16) (Ban hành kèm theo Quyết định số 853/QĐ-ĐHKTKTCN ngày 28/8/2023 của H"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_21",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 8. Trách nhiệm của các đơn vị liên quan trong việc tổ chức, dạy học các học phần tiếng Anh] 3.  Khoa Công nghệ thông tin chịu trách nhiệm chuẩn bị phòng thi, đảm bảo các tiêu chuẩn kỹ thuật để ra theo yêu cầu của IIG Việt Nam, đáp ứng"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_18",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] ## 3. Quỹ học bổng khuyến khích học tập:   Quỹ học bổng khuyến khích học tập được bố trí tối thiểu bằng 8% nguồn thu h"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_20",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] 4. Đối với Trung tâm Khảo thí: - Chịu trách nhiệm về điểm thi của sinh viên trên hệ thống phần mềm quản lý đào tạo của"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_26",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 1a] - STT: 4, Tên học phần: Tiếng Anh 3, Tên HP viết tắt: TA3, Số tín chỉ: 4, Điểm đầu vào TOEIC Online: 350, Điểm đầu ra TOEIC Online: 425, Ghi chú: Học phần bắt buộc thứ 3 dành cho sinh viên có điểm TOEIC online từ 350-420. - STT"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_20",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 8. Trách nhiệm của các đơn vị liên quan trong việc tổ chức, dạy học các học phần tiếng Anh] ## Điều 8. Trách nhiệm của các đơn vị liên quan trong việc tổ chức, dạy học các học phần tiếng Anh   1.  Các Phòng, Trung tâm, Khoa và Cố vấn "
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "phân loại KKHT",
+      "created_at": "2026-05-06T11:56:28"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại.",
+      "created_at": "2026-05-06T11:56:29",
+      "sources": [
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_19",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 4. Tổ chức kiểm tra trình độ tiếng Anh đầu vào] ## Điều 4. Tổ chức kiểm tra trình độ tiếng Anh đầu vào   1. Sau khi sinh viên nhập học, Nhà trường tổ chức kiểm tra trình độ Tiếng Anh đầu vào đối với sin"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_25",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - 11. Tài liệu tham khảo] ## 11. Tài liệu tham khảo   *   Xếp riêng theo các nhóm ngôn ngữ (Việt, Anh, Pháp, Đức, Nga, ."
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_27",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn luyện:   [DỮ"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_22",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Danh mục các chữ viết tắt - 9. Phần nội dung chính của KLTN:] *   Trình bày cách làm để đạt được các dữ liệu (nội dung"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_20",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 4. Tổ chức kiểm tra trình độ tiếng Anh đầu vào] - Tự học nâng cao trình độ và dự kiểm tra lại theo kế hoạch của Nhà trường; - Đăng ký học thêm học phần 'Tiếng Anh tăng cường đầu vào' trên hệ thống phần "
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_26",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - 11. Tài liệu tham khảo] *   nhà xuất bản, (dấu phẩy cuối tên nhà xuất bản) *   nơi xuất bản. (dấu chấm kết thúc tài li"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_28",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: 3, Điểm rèn luyện: Từ 70 đến dưới 80 điểm, Phân loại RL: Đạt loại Khá. - TT: 4, Điểm rèn luyện: Từ 50 đến dưới 70 điểm, Phân loại RL: Đạt loại Trung bình. - TT: 5, Điểm r"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Phân loại học bổng KKHT",
+      "created_at": "2026-05-06T11:57:05"
+    },
+    {
+      "role": "assistant",
+      "content": "Để phân loại học bổng KKHT, sinh viên cần tuân thủ tiêu chí sau:\n\n1. **Tiêu chí điểm TBC học tập (Đối chiếu và chuyển sang thang điểm 10):**\n   - Xuất sắc: Đạt điểm từ 3,60 đến 4,00\n   - Giỏi: Đạt điểm từ 3,20 đến 3,59\n   - Khá: Đạt điểm từ 2,50 đến 3,19\n\n2. **Tiêu chí điểm rèn luyện:**\n   - Xuất sắc: Đạt điểm RL loại Xuất sắc\n   - Giỏi: Đạt điểm RL loại Tốt trở lên\n   - Khá: Đạt điểm RL loại Khá trở lên\n\nSố lượng sinh viên thuộc diện được xét, cấp học bổng nhiều hơn số xuất học bổng thì sẽ căn cứ vào điểm TBCHT và điểm rèn luyện để xét từ cao xuống thấp. Trường hợp điểm TBCHT và điểm rèn luyện bằng nhau, Hiệu trưởng (hoặc Phó Hiệu trưởng được Hiệu trưởng ủy quyền) sẽ căn cứ thực tế xác định số lượng được xét cấp học bổng KKHT.",
+      "created_at": "2026-05-06T11:57:11",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_13",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học kỳ.] ## Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 3, Học bổng loại: Loại Xuất sắc, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức học phí của ngành học/tín c"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_16",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] ## 2. Mức học bổng KKHT:   Học bổng khuyến khích học tập (HBKKHT) của sinh viên được tính như sau:   - Thu học phí theo số tín chỉ sin"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "hệ số của từng học bổng",
+      "created_at": "2026-05-06T11:57:39"
+    },
+    {
+      "role": "assistant",
+      "content": "Hệ số học bổng KKHT được quy định cụ thể như sau:\n\n- Loại Xuất sắc: Hệ số 1.4\n- Loại Giỏi: Hệ số 1.2\n- Loại Khá: Hệ số 1.0",
+      "created_at": "2026-05-06T11:57:40",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_13",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học kỳ.] ## Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 3, Học bổng loại: Loại Xuất sắc, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức học phí của ngành học/tín c"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_16",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] ## 2. Mức học bổng KKHT:   Học bổng khuyến khích học tập (HBKKHT) của sinh viên được tính như sau:   - Thu học phí theo số tín chỉ sin"
+        ]
+      ]
+    }
+  ]
+}

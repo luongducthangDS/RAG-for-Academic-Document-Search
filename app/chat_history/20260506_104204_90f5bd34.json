@@ -1,0 +1,37 @@
+{
+  "session_id": "20260506_104204_90f5bd34",
+  "created_at": "2026-05-06T10:42:47",
+  "updated_at": "2026-05-06T10:43:18",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Phân loại học bổng KKHT",
+      "created_at": "2026-05-06T10:42:47"
+    },
+    {
+      "role": "assistant",
+      "content": "Học bổng KKHT được phân loại thành 3 loại dựa trên các tiêu chí sau:\n\n1. **Loại Xuất sắc**:\n   - Tiêu chí: Điểm TBC học tập từ 3,60 đến 4,00 hoặc đạt điểm rèn luyện loại Xuất sắc.\n   - Xếp loại học bổng: Đạt điểm từ 3,20 đến 3,59 hoặc đạt điểm rèn luyện loại Tốt trở lên.\n\n2. **Loại Giỏi**:\n   - Tiêu chí: Điểm TBC học tập từ 2,50 đến 3,19 hoặc đạt điểm rèn luyện loại Khá trở lên.\n   - Xếp loại học bổng: Đạt điểm từ 2,50 đến 3,19 hoặc đạt điểm rèn luyện loại Khá trở lên.\n\nMỗi loại học bổng có hệ số khác nhau:\n- **Loại Giỏi**: Hệ số 1,2.\n- **Loại Xuất sắc**: Hệ số 1,4.\n\nHọc bổng được cấp dựa trên điểm TBCHT và điểm rèn luyện, với việc xét từ cao xuống thấp. Trường hợp điểm TBCHT và điểm rèn luyện bằng nhau, Hiệu trưởng sẽ quyết định số lượng được xét cấp học bổng KKHT dựa trên thực tế.",
+      "created_at": "2026-05-06T10:43:18",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_16",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_19",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 2, Học bổng loại: Loại Giỏi, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức học phí của ngành học/tín chỉ n"
+        ]
+      ]
+    }
+  ]
+}

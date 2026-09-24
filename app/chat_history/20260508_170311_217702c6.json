@@ -1,0 +1,166 @@
+{
+  "session_id": "20260508_170311_217702c6",
+  "created_at": "2026-05-08T17:03:56",
+  "updated_at": "2026-05-08T17:11:58",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Sinh viên cần đáp ứng điều kiện gì để được xét miễn học, miễn thi các học phần tiếng Anh?",
+      "created_at": "2026-05-08T17:03:56"
+    },
+    {
+      "role": "assistant",
+      "content": "Để được xét miễn học, miễn thi các học phần tiếng Anh, sinh viên cần thỏa mãn một trong các điều kiện sau:\n\n- Có bằng cử nhân chuyên ngành ngôn ngữ Anh.\n- Có chứng chỉ tiếng Anh theo khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam đạt kết quả theo quy định còn thời hạn.\n- Có một trong các Chứng chỉ Tiếng Anh quốc tế đạt số điểm theo quy định và còn thời hạn.\n- Có chứng chỉ tiếng Anh bậc 3/6 trở lên theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam do các đơn vị được Bộ Giáo dục và Đào tạo cho phép tổ chức thi, cấp chứng chỉ.\n\nNgoài ra, sinh viên cũng cần có đơn đề nghị và nộp theo mẫu đã được quy định.",
+      "created_at": "2026-05-08T17:10:41",
+      "sources": [
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_25",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] - c. Có chứng chỉ chứng nhận năng lực Tiếng Anh đạt mức tương đương trình độ bậc 2 (đối với hệ cao đẳng) và bậc 3 (đối với hệ đại học) t"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_75",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 1. Điều kiện xét:] d) Sinh viên phải đóng học phí đối với các học phần tiếng Anh bắt buộc, kể cả các trường hợp được miễn học, miễn để tích lũy đủ số tín chỉ trong chương trình đào tạo; e) Các trường hợp đặc biệt khác do Hiệu"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_22",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] ## 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi   Sinh viên thỏa mãn một trong các điều kiện sau đây, khi có đơn đề nghị, sẽ được xem"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_74",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 1. Điều kiện xét:] ### 1. Điều kiện xét: a) Sinh viên có bằng cử nhân cao đẳng, đại học ngành ngôn ngữ Anh trở lên được xét miễn kiểm tra tiếng Anh đầu vào, được quy đổi điểm 10 tất cả các học phần tiếng Anh bắt buộc trong ch"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_23",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] 2. Thủ tục xét miễn học, miễn thi và chuyển điểm quy đổi - a. Sinh viên thỏa mãn các điều kiện về miễn học, miễn thi thực hiện các thủ tục sau: - N"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_49",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: ĐƯỢC MIỄN HỌC, MIỄN THI HỌC PHẦN ANH VĂN] ## ĐƯỢC MIỄN HỌC, MIỄN THI HỌC PHẦN ANH VĂN   Kính gửi :   - Ban Giám hiệu Trường Đại học KT -KT Công nghiệp - Phòng Đào tạo, Phòng Quản lý Chất lượng, Khoa Ngoại ng"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_24",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] ## Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp   1. Nhà trường tổ chức kiểm tra, đánh giá chuẩn đầu ra ngoại n"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_26",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] - Đăng ký học thêm học phần 'Tiếng Anh tăng cường đầu ra' trên hệ thống phần mềm của nhà trường như các môn học khác và dự kiểm tra lại "
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "xếp hạng điểm rèn luyện bách khoa",
+      "created_at": "2026-05-08T17:11:28"
+    },
+    {
+      "role": "assistant",
+      "content": "Hội đồng cấp Khoa căn cứ vào Quy định hiện hành và đề nghị của Cố vấn học tập (CVHT), tiến hành xem xét đánh giá kết quả rèn luyện của từng lớp và đề nghị Trưởng khoa công nhận. \n\nTheo Quy chế đánh giá điểm rèn luyện của sinh viên (QĐ-747-2018), điểm rèn luyện được phân loại như sau:\n\n- Từ 90 đến dưới 100 điểm: Đạt loại Xuất sắc\n- Từ 80 đến dưới 90 điểm: Đạt loại Tốt\n- Từ 65 đến dưới 80 điểm: Đạt loại Khá\n- Từ 50 đến dưới 65 điểm: Đạt loại Trung bình\n- Từ 35 đến dưới 50 điểm: Đạt loại Yếu\n- Dưới 35 điểm: Đạt loại Kém\n\nNếu bạn cần thông tin chi tiết về quy trình đánh giá hoặc có bất kỳ thắc mắc nào khác liên quan đến điểm rèn luyện, vui lòng cho tôi biết nhé!",
+      "created_at": "2026-05-08T17:11:32",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_35",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 15. Hội đồng đánh giá kết quả rèn luyện] ## Điều 15. Hội đồng đánh giá kết quả rèn luyện   1. Hội đồng cấp Nhà trường - a) Thành phần Hội đồng cấp Nhà trường - b) Nhiệm vụ của Hội đồng cấp trường - Tư vấn giúp"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_32",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 14. Quy trình đánh giá kết quả rèn luyện] ## Điều 14. Quy trình đánh giá kết quả rèn luyện   1. Từng học sinh, sinh viên căn cứ vào kết quả rèn luyện, tự đánh giá theo mức điểm chi tiết do trường quy định trên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_33",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 14. Quy trình đánh giá kết quả rèn luyện] 4. Hội đồng cấp Trường họp xét, thống nhất và trình Hiệu trưởng xem xét và quyết định công nhận kết quả.   Trong vòng 1 tuần sau khi có kết quả công nhận điểm rèn luyệ"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_29",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gian sinh viên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 9. Đối với sinh viên chuyển trường được sự đồng ý của Hiệu trưởng hai cơ sở giáo dục thì được bảo lưu kết quả rèn luyện ở trường cũ khi học tại Trường mới và tiếp tục được đánh giá k"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_27",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn luyện:   [DỮ"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_28",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: 3, Điểm rèn luyện: Từ 70 đến dưới 80 điểm, Phân loại RL: Đạt loại Khá. - TT: 4, Điểm rèn luyện: Từ 50 đến dưới 70 điểm, Phân loại RL: Đạt loại Trung bình. - TT: 5, Điểm r"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_36",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 15. Hội đồng đánh giá kết quả rèn luyện] - Sau khi có kết luận chính thức của Hội đồng cấp khoa, các Khoa chuyển kết quả đánh giá điểm rèn luyện của sinh viên về phòng Công tác Sinh viên, Phòng Công tác Sinh v"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "xếp hạng điểm rèn luyện của sinh viên bách khoa",
+      "created_at": "2026-05-08T17:11:53"
+    },
+    {
+      "role": "assistant",
+      "content": "Để xếp hạng điểm rèn luyện của sinh viên Bách Khoa theo quy định của Trường Đại học Kinh tế - Kỹ thuật Công nghiệp (UNETI), chúng ta cần tham chiếu đến các quy định về phân loại điểm rèn luyện. Dựa trên tài liệu tham khảo số 4:\n\n- Điểm rèn luyện từ 90 đến 100 điểm, sinh viên được xếp loại Xuất sắc.\n- Điểm rèn luyện từ 80 đến dưới 90 điểm, sinh viên được xếp loại Tốt.\n- Điểm rèn luyện từ 65 đến dưới 80 điểm, sinh viên được xếp loại Khá.\n- Điểm rèn luyện từ 50 đến dưới 65 điểm, sinh viên được xếp loại Trung bình (TBK).\n- Điểm rèn luyện từ 35 đến dưới 50 điểm, sinh viên được xếp loại Yếu.\n- Điểm rèn luyện dưới 35 điểm, sinh viên được xếp loại Kém.\n\nVì vậy, nếu sinh viên Bách Khoa đạt điểm rèn luyện từ 90 đến dưới 100 điểm, họ sẽ được xếp loại Xuất sắc. Nếu điểm rèn luyện từ 80 đến dưới 90 điểm, sinh viên sẽ được xếp loại Tốt, và cứ thế theo từng mức điểm.",
+      "created_at": "2026-05-08T17:11:58",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_30",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 6. Đối với sinh viên khuyết tật, tàn tật, mồ côi cả cha lẫn mẹ hoặc hoàn cảnh gia đình đặc biệt khó khăn có xác nhận của địa phương theo quy định đối với những hoạt động rèn luyện kh"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_29",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gian sinh viên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 9. Đối với sinh viên chuyển trường được sự đồng ý của Hiệu trưởng hai cơ sở giáo dục thì được bảo lưu kết quả rèn luyện ở trường cũ khi học tại Trường mới và tiếp tục được đánh giá k"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_27",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn luyện:   [DỮ"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_35",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 15. Hội đồng đánh giá kết quả rèn luyện] ## Điều 15. Hội đồng đánh giá kết quả rèn luyện   1. Hội đồng cấp Nhà trường - a) Thành phần Hội đồng cấp Nhà trường - b) Nhiệm vụ của Hội đồng cấp trường - Tư vấn giúp"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_8",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng] ## Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng   Văn bản này quy định việc đánh giá kết quả rèn luyện của sinh viên Trường Đại học Kinh tế - Kỹ thuật Công nghiệp"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_28",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: 3, Điểm rèn luyện: Từ 70 đến dưới 80 điểm, Phân loại RL: Đạt loại Khá. - TT: 4, Điểm rèn luyện: Từ 50 đến dưới 70 điểm, Phân loại RL: Đạt loại Trung bình. - TT: 5, Điểm r"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_36",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 15. Hội đồng đánh giá kết quả rèn luyện] - Sau khi có kết luận chính thức của Hội đồng cấp khoa, các Khoa chuyển kết quả đánh giá điểm rèn luyện của sinh viên về phòng Công tác Sinh viên, Phòng Công tác Sinh v"
+        ]
+      ]
+    }
+  ]
+}

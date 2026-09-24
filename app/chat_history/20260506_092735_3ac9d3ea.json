@@ -1,0 +1,130 @@
+{
+  "session_id": "20260506_092735_3ac9d3ea",
+  "created_at": "2026-05-06T09:27:38",
+  "updated_at": "2026-05-06T09:38:40",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu",
+    "user_name": "thang"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "chào bạn",
+      "created_at": "2026-05-06T09:27:38"
+    },
+    {
+      "role": "assistant",
+      "content": "Chào bạn. Bạn có thể hỏi về quy chế, học vụ, học phần, điều kiện tốt nghiệp hoặc chuẩn đầu ra.",
+      "created_at": "2026-05-06T09:27:38",
+      "sources": []
+    },
+    {
+      "role": "user",
+      "content": "điều kiện xét tốt nghiệp là gì",
+      "created_at": "2026-05-06T09:27:54"
+    },
+    {
+      "role": "assistant",
+      "content": "Để xét tốt nghiệp, sinh viên cần đáp ứng các điều kiện sau:\n\n1. Đạt chuẩn đầu ra tiếng Anh (chuẩn đầu ra tiếng Anh là điều kiện bắt buộc sinh viên phải đạt được để đủ điều kiện xét tốt nghiệp).\n   \n2. Điểm do Hội đồng đánh giá đồ án, khóa luận tốt nghiệp đánh giá phải đạt yêu cầu quy định tại Quy chế đào tạo đại học, cao đẳng hệ chính quy theo hệ thống tín chỉ.\n\n3. Sinh viên phải tham gia đánh giá KLTN và đạt kết quả tối thiểu (nếu có).\n\n4. Đối với các trường hợp đặc biệt, nếu có lý do chính đáng, Hội đồng đánh giá có thể xem xét và chấp thuận cho sinh viên đăng ký thực hiện KLTN ở các học kỳ tiếp theo.",
+      "created_at": "2026-05-06T09:28:23",
+      "sources": [
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_47",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 12. Điều kiện tổ chức và quy trình đánh giá KLTN: - 2. Theo hình thức lập hội đồng đánh giá KLTN: Theo thứ t"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_11",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 5. Điều kiện để sinh viên được tham gia đánh giá KLTN:] ## Điều 5. Điều kiện để sinh viên được tham gia đánh"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_9",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 2. Giải thích từ ngữ] ## Điều 2. Giải thích từ ngữ 1. TOEIC Placement Test Online: Bài thi TOEIC trực tuyến được tổ chức thi 3 lần/1 khóa học (không có phiếu điểm). a) Lần thi thứ 1: Dùng để xếp lớp đầu vào và xếp lớp học vượt các học"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "nếu tôi không làm KLTN thì sao",
+      "created_at": "2026-05-06T09:28:55"
+    },
+    {
+      "role": "assistant",
+      "content": "Nếu bạn không làm KLTN, bạn sẽ không được tính điểm cho phần luận văn tốt nghiệp này. Bạn sẽ nhận điểm F cho phần luận văn tốt nghiệp. \n\nSau đó, bạn sẽ không được đăng ký thực hiện KLTN ở các học kỳ tiếp theo. Thay vào đó, bạn cần đăng ký học các học phần khác để tích lũy đủ số tín chỉ được xét công nhận tốt nghiệp.\n\nTuy nhiên, nếu có lý do chính đáng, giáo viên hướng dẫn (CBHD) có thể đề xuất và khoa/bộ môn xác nhận, sau đó trình nhà trường duyệt, bạn vẫn có thể đăng ký thực hiện KLTN ở các học kỳ tiếp theo.",
+      "created_at": "2026-05-06T09:28:59",
+      "sources": [
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_35",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 9. Quy định về việc theo dõi, đánh giá quá trình thực hiện KLTN.] - Đình chỉ KLTN nếu xét thấy không có khả "
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_8",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Chương I: NHỮNG QUY ĐỊNH CHUNG - Điều 2. Thời gian tổ chức thực hiện và đánh giá khoá luận tốt nghiệp] ### Điều 2"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_47",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 12. Điều kiện tổ chức và quy trình đánh giá KLTN: - 2. Theo hình thức lập hội đồng đánh giá KLTN: Theo thứ t"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "cách trình bày khoá luận tốt nghiệp",
+      "created_at": "2026-05-06T09:31:31"
+    },
+    {
+      "role": "assistant",
+      "content": "Để trình bày KLTN, sinh viên cần tuân thủ các quy định sau:\n\n1. **Mở đầu phần kết quả**: Mô tả chung về nội dung đề tài đã thực hiện, không lặp lại chi tiết đã nêu trong phần trước. Kết quả phải được trình bày ngắn gọn, rõ ràng, kết hợp giữa bảng, hình ảnh và diễn giải để người đọc dễ hiểu.\n\n2. **Thời gian trình bày**: Sinh viên sẽ trình bày KLTN trong khoảng thời gian từ 10 - 15 phút. Phần trình bày phải được trình diễn trên máy chiếu, sử dụng các tờ giấy khổ lớn (tối thiểu là khổ A1), mô hình minh họa, v.v...\n\n3. **Phần phản biện**: \n   - Người chấm phản biện đọc bản nhận xét luận văn tốt nghiệp và đưa ra các câu hỏi cho sinh viên trả lời.\n   - Các thành viên trong hội đồng cũng đưa ra các câu hỏi cho sinh viên trả lời.\n\n4. **Hội đồng đánh giá**: \n   - Chủ tịch hội đồng tổng hợp các câu hỏi từ các thành viên, đưa ra từ 3 - 5 câu chính thức.\n   - Sinh viên trả lời câu hỏi của hội đồng và các đại biểu trong khoảng thời gian 10 - 15 phút.\n   - CBHD đọc bản nhận xét sinh viên trong quá trình làm KLTN.\n   - Mỗi thành viên hội đồng sẽ cho điểm bằng phiếu chấm cho từng sinh viên.\n\nNhớ rằng, khi trình bày, sinh viên cần chú trọng đến việc trình bày một cách trung thực, khách quan và rõ ràng, đảm bảo đáp ứng đầy đủ các yêu cầu về thời gian, khối lượng và hình thức trình bày đã được quy định.",
+      "created_at": "2026-05-06T09:31:39",
+      "sources": [
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_25",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 7. Quy định về thời gian nộp, khối lượng và hình thức trình bày KLTN:] Kết quả được viết một cách trung thực"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_44",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 12. Điều kiện tổ chức và quy trình đánh giá KLTN: - 2. Theo hình thức lập hội đồng đánh giá KLTN: Theo thứ t"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_8",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Chương I: NHỮNG QUY ĐỊNH CHUNG - Điều 2. Thời gian tổ chức thực hiện và đánh giá khoá luận tốt nghiệp] ### Điều 2"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "tôi vắng 1 tiết học thì bị trừ mấy điểm rèn luyện",
+      "created_at": "2026-05-06T09:38:39"
+    },
+    {
+      "role": "assistant",
+      "content": "Theo quy chế đánh giá điểm rèn luyện của sinh viên, nếu sinh viên vắng 1 tiết học, sẽ bị trừ 2 điểm tối đa.",
+      "created_at": "2026-05-06T09:38:40",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_28",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: b. Bị xử lý và trừ điểm rèn luyện (trừ tối đa 40 điểm)] - TT: 2, Nội dung trừ điểm: Báo cáo không trung thực, có hành vi bao che cho vi phạm của các bạn trong lớp., Điểm trừ tối đa: 3.   Điểm rèn luyện t"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_24",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: b. Bị xử lý và trừ điểm rèn luyện (trừ tối đa 40 điểm)] ## b. Bị xử lý và trừ điểm rèn luyện (trừ tối đa 40 điểm)   [DỮ LIỆU BẢNG QUY ĐỔI]: - TT: I, Nội dung trừ điểm: Điểm trừ về ý thức học tập, Điểm tr"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_26",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: b. Bị xử lý và trừ điểm rèn luyện (trừ tối đa 40 điểm)] - TT: 5, Nội dung trừ điểm: Không đóng học phí đúng thời hạn quy định của nhà trường, Điểm trừ tối đa: 4. - TT: III, Nội dung trừ điểm: Điểm trừ về"
+        ]
+      ]
+    }
+  ]
+}
