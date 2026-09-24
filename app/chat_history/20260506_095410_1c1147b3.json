@@ -1,0 +1,38 @@
+{
+  "session_id": "20260506_095410_1c1147b3",
+  "created_at": "2026-05-06T09:54:53",
+  "updated_at": "2026-05-06T09:55:19",
+  "metadata": {
+    "user_name": "thang123",
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "đèn rèn luyện mức khá là bao nhiêu",
+      "created_at": "2026-05-06T09:54:53"
+    },
+    {
+      "role": "assistant",
+      "content": "Để đạt được mức rèn luyện khá, sinh viên cần đạt điểm rèn luyện từ 80 đến dưới 90 điểm. Đây là quy định áp dụng cho cả hệ Đại học và hệ Cao đẳng theo tài liệu tham khảo.",
+      "created_at": "2026-05-06T09:55:19",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_30",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn l"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_32",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gia"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: II, Điểm rèn luyện: Hệ Cao đẳng. - TT: 1, Điểm rèn luyện: Từ 90 đến 100 điểm, Phân loại RL: Đạt loại Xuất sắc. - TT: 2, Điểm rèn luyện: Từ 80 đến dưới 90 điểm,"
+        ]
+      ]
+    }
+  ]
+}

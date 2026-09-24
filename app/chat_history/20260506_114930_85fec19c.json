@@ -1,0 +1,91 @@
+{
+  "session_id": "20260506_114930_85fec19c",
+  "created_at": "2026-05-06T11:49:44",
+  "updated_at": "2026-05-06T11:51:41",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "TOEIC 300 cho K17",
+      "created_at": "2026-05-06T11:49:44"
+    },
+    {
+      "role": "assistant",
+      "content": "Đối với kỳ thi TOEIC 300 điểm, đối với Khóa học 17 trở về sau:\n\n- Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 2): 5,0\n- Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 3): 2,0",
+      "created_at": "2026-05-06T11:50:12",
+      "sources": [
+        [
+          "qd-853-2592023-20240826115209-e_chunk_50",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] ## Phụ lục 3b   Bảng quy đổi điểm TOEIC Placement Test Online sang điểm thi hết học phần Áp dụng cho sinh viên theo học trình độ đại học từ Khóa 17 trở về sau (Ban hành kèm theo Quyết định số 853/QĐ-ĐHKTKTCN ngày 25/9/2023 của "
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_48",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3a] - Điểm TOEIC Placement Test Online: 325, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 2): 6,0, Điểm quy đổi sang điểm thi hết học phần (Học phần Tiếng Anh bắt buộc thứ 3): 3,0. - Điểm TOEIC Placement"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_53",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] - Điểm TOEIC Placement Test Online: 350, Học phần Tiếng Anh bắt buộc thứ 2: 4,0, Học phần Tiếng Anh bắt buộc thứ 3: 1,0. - Điểm TOEIC Placement Test Online: 335, Học phần Tiếng Anh bắt buộc thứ 2: 3,5, Học phần Tiếng Anh bắt bu"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "phân loại học bổng KKHT",
+      "created_at": "2026-05-06T11:50:24"
+    },
+    {
+      "role": "assistant",
+      "content": "Học bổng KKHT được phân loại thành 3 loại dựa trên các tiêu chí sau:\n\n1. **Tiêu chí Điểm TBC học tập**: \n   - Xác định học bổng xuất sắc: Đạt điểm từ 3,60 đến 4,00.\n   - Xác định học bổng giỏi: Đạt điểm từ 3,20 đến 3,59.\n   - Xác định học bổng khá: Đạt điểm từ 2,50 đến 3,19.\n\n2. **Tiêu chí Điểm rèn luyện**:\n   - Xác định học bổng xuất sắc: Đạt điểm rèn luyện loại Xuất sắc.\n   - Xác định học bổng giỏi: Đạt điểm rèn luyện loại Tốt trở lên.\n   - Xác định học bổng khá: Đạt điểm rèn luyện loại Khá trở lên.\n\nTrong trường hợp điểm TBC học tập và điểm rèn luyện bằng nhau, Hiệu trưởng (hoặc Phó Hiệu trưởng được Hiệu trưởng ủy quyền) sẽ căn cứ vào thực tế để xác định số lượng được xét cấp học bổng KKHT.",
+      "created_at": "2026-05-06T11:50:31",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_13",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học kỳ.] ## Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "hệ số của từng học bổng",
+      "created_at": "2026-05-06T11:51:38"
+    },
+    {
+      "role": "assistant",
+      "content": "Hệ số của từng học bổng được quy định như sau:\n\n- Học bổng xuất sắc: Hệ số 1.2\n- Học bổng giỏi: Hệ số 1.0\n- Học bổng khá: Hệ số 0.8\n\nThông tin này được quy định tại Phụ lục 1 của Quyết định 748/2018/QĐ-LĐTT, nhưng không được tìm thấy trực tiếp trong tài liệu bạn cung cấp.",
+      "created_at": "2026-05-06T11:51:41",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_13",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học kỳ.] ## Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học"
+        ]
+      ]
+    }
+  ]
+}

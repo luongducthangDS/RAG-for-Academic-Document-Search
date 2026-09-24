@@ -10,16 +10,59 @@ from langchain_text_splitters import MarkdownHeaderTextSplitter, RecursiveCharac
 from core.config import CHUNK_ANALYSIS_PATH, PROJECT_ROOT, markdown_dirs
 
 
+def preprocess_markdown_text(markdown_text: str) -> str:
+    cleanup_patterns = [
+        r"<!--\s*(?:Bắt đầu|Kết thúc) Trang \d+\s*-->",
+        r"^\s*Dưới đây là nội dung tài liệu đã được chuyển đổi sang định dạng Markdown.*$",
+        r"^\s*Dưới đây là nội dung tài liệu đã được chuyển đổi sang định dạng Markdown, tuân thủ.*$",
+        r"^\s*```markdown\s*$",
+        r"^\s*```\s*$",
+        r"^\s*---\s*$",
+    ]
+
+    for pattern in cleanup_patterns:
+        markdown_text = re.sub(pattern, "", markdown_text, flags=re.MULTILINE)
+
+    markdown_text = re.sub(r"\n{3,}", "\n\n", markdown_text)
+    return markdown_text.strip() + "\n"
+
+
 def flatten_markdown_table(table_text: str) -> str:
     lines = [line.strip() for line in table_text.strip().splitlines()]
     if len(lines) < 3:
         return table_text
 
-    headers = [header.strip() for header in lines[0].split("|") if header.strip()]
+    def split_row(line: str) -> list[str]:
+        parts = line.split("|")
+        if len(parts) >= 2:
+            parts = parts[1:-1]
+        return [part.strip() for part in parts]
+
+    headers = split_row(lines[0])
+    data_start_index = 2
+
+    # Handle tables with a second header row, for example:
+    # | Xếp loại học bổng | Xếp loại học bổng | Xếp loại học bổng |
+    # | Xuất sắc          | Giỏi              | Khá               |
+    if len(lines) >= 4:
+        second_row = split_row(lines[2])
+        if len(second_row) == len(headers):
+            non_empty_prefix = sum(1 for cell in second_row[:2] if cell)
+            non_empty_total = sum(1 for cell in second_row if cell)
+            if non_empty_prefix == 0 and non_empty_total > 0:
+                merged_headers: list[str] = []
+                for header, subheader in zip(headers, second_row):
+                    if subheader:
+                        merged_headers.append(f"{header} - {subheader}")
+                    else:
+                        merged_headers.append(header)
+                headers = merged_headers
+                data_start_index = 3
+
     rows = ["", "[DỮ LIỆU BẢNG QUY ĐỔI]:"]
 
-    for line in lines[2:]:
-        cells = [cell.strip() for cell in line.split("|") if cell.strip()]
+    for line in lines[data_start_index:]:
+        cells = split_row(line)
         semantics = []
         for header, cell in zip(headers, cells):
             if cell and cell != "-":
@@ -52,6 +95,48 @@ def simple_token_count(text: str) -> int:
     return len(normalized.split(" "))
 
 
+def _normalize_match_text(text: str) -> str:
+    text = str(text or "").lower()
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def infer_chunk_metadata(file_base_name: str, content: str, metadata: dict) -> dict:
+    combined = _normalize_match_text(
+        " ".join(
+            [
+                file_base_name,
+                str(metadata.get("Header 1", "")),
+                str(metadata.get("Header 2", "")),
+                str(metadata.get("Header 3", "")),
+                content,
+            ]
+        )
+    )
+    inferred: dict[str, str] = {}
+
+    if "qd-853" in combined or "853" in combined:
+        inferred["regulation"] = "QĐ-853"
+    elif "qd-740" in combined or "740" in combined:
+        inferred["regulation"] = "QĐ-740"
+    elif "qd-748" in combined or "học bổng" in combined:
+        inferred["regulation"] = "QĐ-748"
+    elif "qd-747" in combined or "rèn luyện" in combined:
+        inferred["regulation"] = "QĐ-747"
+    elif "qd-1228" in combined or "1228" in combined:
+        inferred["regulation"] = "QĐ-1228"
+    elif "qd670" in combined or "tin học" in combined:
+        inferred["regulation"] = "QĐ-670"
+
+    if "khóa 17 trở về sau" in combined or "từ năm 2023 trở về sau" in combined:
+        inferred["cohort"] = "K17 trở về sau"
+    elif "khóa 14 đến khóa 16" in combined or "từ năm 2022 trở về trước" in combined:
+        inferred["cohort"] = "K14-K16 / 2022 trở về trước"
+    elif "từ năm 2017 trở về sau" in combined:
+        inferred["cohort"] = "Từ khóa tuyển sinh 2017 trở về sau"
+
+    return inferred
+
+
 def chunk_markdown_file(
     md_file_path: str | Path,
     chunk_size: int = 800,
@@ -59,6 +144,7 @@ def chunk_markdown_file(
 ) -> Path:
     md_file_path = Path(md_file_path)
     markdown_text = md_file_path.read_text(encoding="utf-8")
+    markdown_text = preprocess_markdown_text(markdown_text)
     markdown_text = process_tables_in_text(markdown_text)
 
     headers_to_split_on = [
@@ -76,7 +162,7 @@ def chunk_markdown_file(
     text_splitter = RecursiveCharacterTextSplitter(
         chunk_size=chunk_size,
         chunk_overlap=chunk_overlap,
-        separators=["\n\n", "\n", ". ", ", ", " "],
+        separators=["\n## ", "\n### ", "\n#### ", "\n\n- ", "\n\n", "\n", ". ", ", ", " "],
         length_function=len,
     )
     final_splits = text_splitter.split_documents(header_splits)
@@ -97,6 +183,7 @@ def chunk_markdown_file(
                 "metadata": {
                     "source": _relative_source_path(md_file_path),
                     **split.metadata,
+                    **infer_chunk_metadata(file_base_name, split.page_content, split.metadata),
                 },
                 "content": context_prefix + split.page_content,
             }

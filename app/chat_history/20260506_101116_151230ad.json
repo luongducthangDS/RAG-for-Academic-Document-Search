@@ -1,0 +1,118 @@
+{
+  "session_id": "20260506_101116_151230ad",
+  "created_at": "2026-05-06T10:11:28",
+  "updated_at": "2026-05-06T10:16:09",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Phân loại học bổng KKHT",
+      "created_at": "2026-05-06T10:11:28"
+    },
+    {
+      "role": "assistant",
+      "content": "Học bổng KKHT được phân loại thành 3 loại dựa trên các tiêu chí sau:\n\n1. **Loại Xuất sắc**:\n   - Tiêu chí: Điểm TBC học tập từ 3,60 đến 4,00 hoặc đạt điểm rèn luyện loại Xuất sắc.\n   - Xếp loại học bổng: Đạt điểm từ 3,60 đến 4,00: Khá, Đạt điểm từ 3,20 đến 3,59: Chú, Đạt điểm từ 2,50 đến 3,19: Không có học bổng.\n\n2. **Loại Giỏi**:\n   - Tiêu chí: Điểm TBC học tập từ 3,20 đến 3,59 hoặc đạt điểm rèn luyện loại Tốt trở lên.\n   - Xếp loại học bổng: Đạt điểm từ 3,20 đến 3,59: Khá, Đạt điểm từ 2,50 đến 3,19: Chú, Không có học bổng.\n\n3. **Loại Chuẩn**:\n   - Tiêu chí: Điểm TBC học tập từ 2,50 đến 3,19 hoặc đạt điểm rèn luyện loại Khá trở lên.\n   - Xếp loại học bổng: Đạt điểm từ 2,50 đến 3,19: Không có học bổng.\n\n(Áp dụng cho K17 trở về sau)",
+      "created_at": "2026-05-06T10:11:59",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_16",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_19",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 2, Học bổng loại: Loại Giỏi, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức học phí của ngành học/tín chỉ n"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Quy đổi điểm TOEIC K17 (điểm 300)",
+      "created_at": "2026-05-06T10:13:42"
+    },
+    {
+      "role": "assistant",
+      "content": "Đối với điểm TOEIC Placement Test Online là 300, theo bảng quy đổi điểm trong Phụ lục 3b (áp dụng cho Khóa 17 trở về sau):\n\n- Điểm TOEIC Placement Test Online: 300, Học phần Tiếng Anh bắt buộc thứ 2: 2,0, Học phần Tiếng Anh bắt buộc thứ 3: 0.\n\nVậy, điểm quy đổi cho Học phần Tiếng Anh bắt buộc thứ nhất sẽ là 2,0.",
+      "created_at": "2026-05-06T10:13:45",
+      "sources": [
+        [
+          "qd-853-2592023-20240826115209-e_chunk_58",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] ## Phụ lục 3b   Bảng quy đổi điểm TOEIC Placement Test Online sang điểm thi hết học phần Áp dụng cho sinh viên theo học trình độ đại học từ Khóa 17 trở về sau (Ban hành kèm theo Quyết định số 853/QĐ-ĐHKTKTCN ngày 25/9/2023 của "
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_62",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 3b] - Điểm TOEIC Placement Test Online: 300, Học phần Tiếng Anh bắt buộc thứ 2: 2,0, Học phần Tiếng Anh bắt buộc thứ 3: 0. - Điểm TOEIC Placement Test Online: 275, Học phần Tiếng Anh bắt buộc thứ 2: 1,5, Học phần Tiếng Anh bắt buộc"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_49",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 2b - Xếp lớp học phần Tiếng Anh - Áp dụng cho sinh viên đại học chính quy các khóa tuyển sinh từ năm 2023 trở về sau (Khóa 17 trở về sau) - 1. Xếp lớp theo điểm bài thi TOEIC Placement Test Online] [DỮ LIỆU BẢNG QUY ĐỔI]: - TT: 1, "
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Quy trình xét học bổng KKHT",
+      "created_at": "2026-05-06T10:14:57"
+    },
+    {
+      "role": "assistant",
+      "content": "Để xét học bổng KKHT, quy trình cụ thể như sau:\n\n1. **Phòng Công tác Sinh viên**:\n   - Xét tuyển sinh viên dựa trên kết quả học tập và rèn luyện.\n   - Tổng hợp danh sách sinh viên đủ điều kiện được xét học bổng.\n   - Đề nghị Hiệu trưởng (hoặc Phó Hiệu trưởng được ủy quyền) ký Quyết định cấp học bổng.\n\n2. **Công bố Quyết định**:\n   - Công bố Quyết định cấp học bổng và danh sách sinh viên đạt học bổng trên Website của Nhà trường.\n\n3. **Phòng Tài chính Kế toán**:\n   - Xác định quỹ học bổng dựa trên nguồn thu học phí hàng năm.\n   - Xác nhận phê duyệt quỹ học bổng.\n\n4. **Cố vấn Học tập**:\n   - Sau 2 tuần kể từ khi tổ chức xét điểm rèn luyện, ký xác nhận kết quả điểm rèn luyện theo danh sách sinh viên từng lớp.\n   - Nhập điểm rèn luyện của từng sinh viên vào phần mềm để làm căn cứ xét học bổng.\n\nĐây là quy trình chung áp dụng cho tất cả các khóa học tại Trường Đại học Kinh tế - Kỹ thuật Công nghiệp.",
+      "created_at": "2026-05-06T10:15:03",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_24",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] - Căn cứ vào kết quả học tập và rèn luyện của sinh viên đủ điều kiện đưa vào xét cấp học bổng, Phòng Công tác Sinh viê"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_21",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 3. Quỹ học bổng khuyến khích học tập:] - Căn cứ vào quy định hiện hành, trên cơ sở đề nghị của các đơn vị chức năng tiến hành họp xét, cấp học bổng khuyến kh"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "TOEIC chuẩn B1:",
+      "created_at": "2026-05-06T10:16:03"
+    },
+    {
+      "role": "assistant",
+      "content": "Để đạt chuẩn B1 theo Khung tham chiếu chung Châu Âu (CEFR), sinh viên cần đáp ứng ít nhất một trong các tiêu chí sau:\n\n1. Điểm TOEIC Quốc tế Test(1) (990): 450\n2. Điểm TOEFL iBT(2) (120): 31\n3. Điểm TOEFL ITP(3) (677): 450\n4. Điểm Cambridge English (230): B1 Preliminary: 140, B1 Business Preliminary: 140, Linguaskill: 140, Aptis (ESOL) Academic (90): B1 102\n5. Điểm PTE(4) (90): 3 (4.0)\n\nTrong bảng quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu, điểm TOEIC (1) LS+RD từ 450 - 595 tương ứng với Khung tham chiếu CEFR B1, và điểm tối thiểu cần đạt là 510.",
+      "created_at": "2026-05-06T10:16:09",
+      "sources": [
+        [
+          "qd-853-2592023-20240826115209-e_chunk_69",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 4a] - Điểm TOEIC Quốc tế Test(1) (990): 450, Điểm TOEFL iBT(2) (120): 31, Điểm TOEFL ITP(3) (677): 450, Điểm Cambridge English (230): B1 Preliminary: 140, B1 Business Preliminary: 140, Linguaskill: 140, Aptis (ESOL) Academic (90): "
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_82",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu] - Khung tham chiếu chung Châu Âu (CEFR): B1, TOEIC (1) LS+RD: 450 - 595, TOEIC (1) SP+WR: SP: 100 - 130<br/>WR: 90 - 120, TOEIC (2"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_68",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 4a] [DỮ LIỆU BẢNG QUY ĐỔI]: - Điểm TOEIC Quốc tế Test(1) (990): 510, Điểm TOEFL iBT(2) (120): 36, Điểm TOEFL ITP(3) (677): 460, Điểm Cambridge English (230): B1 Business Preliminary: 145, Preliminary: 145, Linguaskill: 145, Aptis ("
+        ]
+      ]
+    }
+  ]
+}

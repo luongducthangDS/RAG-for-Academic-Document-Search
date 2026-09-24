@@ -1,0 +1,64 @@
+{
+  "session_id": "20260506_114346_bd6a7d62",
+  "created_at": "2026-05-06T11:43:57",
+  "updated_at": "2026-05-06T11:45:03",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Phân loại học bổng KKHT",
+      "created_at": "2026-05-06T11:43:57"
+    },
+    {
+      "role": "assistant",
+      "content": "Học bổng KKHT được phân loại thành 3 loại dựa trên các tiêu chí sau:\n\n1. **Tiêu chí điểm TBC học tập**:\n   - Xếp loại học bổng Xuất sắc: Đạt điểm từ 3,60 đến 4,00.\n   - Xếp loại học bổng Giỏi: Đạt điểm từ 3,20 đến 3,59.\n   - Xếp loại học bổng Khá: Đạt điểm từ 2,50 đến 3,19.\n\n2. **Tiêu chí điểm rèn luyện**:\n   - Xếp loại học bổng Xuất sắc: Đạt điểm RL loại Xuất sắc.\n   - Xếp loại học bổng Giỏi: Đạt điểm RL loại Tốt trở lên.\n   - Xếp loại học bổng Khá: Đạt điểm RL loại Khá trở lên.\n\nMỗi loại học bổng đều có mức độ ưu tiên khác nhau, nhưng không có thông tin chi tiết về mức học bổng cụ thể cho từng loại học bổng. Thông tin về mức học bổng được quy định riêng cho từng học kỳ, nên cần xem Phụ lục hoặc Quyết định cụ thể để biết chính xác.",
+      "created_at": "2026-05-06T11:44:29",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_13",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học kỳ.] ## Điều 3. Phân loại học bổng và mức học bổng KKHT được quy định cho từng học"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "chỉ số của từng loại ",
+      "created_at": "2026-05-06T11:44:57"
+    },
+    {
+      "role": "assistant",
+      "content": "Để tính chỉ số của từng loại điểm trong Khoa Luận Thuyết Nghiệm (KLTN), chúng ta cần tuân theo cách tính được quy định tại [Tài liệu 1]. Theo đó:\n\n1. Điểm đánh giá quá trình thực hiện KLTN do CBHD chấm theo thang điểm 10, làm tròn đến một chữ số thập phân: Được tính với trọng số 40%.\n\n2. Điểm đánh giá KLTN:\n   a) Đối với hình thức chấm KLTN: Điểm chấm KLTN do hai giảng viên chấm thống nhất theo thang điểm 10, làm tròn đến một chữ số thập phân: Được tính với trọng số 60%.\n   b) Đối với hình thức lập hội đồng đánh giá KLTN: Điểm chấm đánh giá KLTN (là điểm trung bình của các ủy viên hội đồng) theo thang điểm 10, làm tròn đến một chữ số thập phân: Được tính với trọng số 60%.\n\nNhư vậy, tổng chỉ số của KLTN sẽ là sự kết hợp giữa ba loại điểm trên, với trọng số tương ứng như đã nêu.",
+      "created_at": "2026-05-06T11:45:03",
+      "sources": [
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_37",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 13. Cách tính điểm KLTN] ## Điều 13. Cách tính điểm KLTN Điểm KLTN được làm tròn đến một chữ số thập phân, là điể"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_17",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 2. Mức học bổng KKHT:] - STT: 3, Học bổng loại: Loại Xuất sắc, Mức học bổng KKHT đối với sinh viên đào tạo theo tín chỉ: Bằng mức học phí của ngành học/tín c"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_76",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 2. Quy trình xét:] ### 2. Quy trình xét: Bước 1: Sinh viên đủ điều kiện làm đơn đề nghị theo mẫu ở phụ lục 6a hoặc 6b kèm theo bản sao công chứng bằng tốt nghiệp hoặc bản sao chứng chỉ ngoại ngữ được cấp theo Khung năng lực n"
+        ]
+      ]
+    }
+  ]
+}
