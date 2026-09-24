@@ -210,6 +210,86 @@ def build_ragas_dataset(
     return EvaluationDataset.from_list(samples), raw_records
 
 
+def build_qualitative_samples(
+    questions_path: str | Path = DEFAULT_QUESTIONS_PATH,
+    db_directory: str | Path = CHROMA_DIR,
+    top_k: int = 3,
+    answer_backend: str = "local",
+    gemini_api_key: str | Sequence[str] | None = None,
+    gemini_model: str = DEFAULT_GEMINI_MODEL,
+    limit: int | None = None,
+) -> list[dict[str, Any]]:
+    if answer_backend not in {"gemini", "local"}:
+        raise ValueError("answer_backend must be 'gemini' or 'local'.")
+
+    api_keys = resolve_gemini_keys(gemini_api_key)
+    key_rotator = GeminiKeyRotator(api_keys) if api_keys else None
+    if answer_backend == "gemini" and not api_keys:
+        raise ValueError("Gemini backend requires GOOGLE_API_KEY or GEMINI_API_KEY.")
+
+    retrieval_system = initialize_retrieval_system(db_directory=db_directory)
+    local_tokenizer = None
+    local_pipeline = None
+    if answer_backend == "local":
+        local_tokenizer, local_pipeline = initialize_local_llm()
+
+    questions = load_questions_dataset(questions_path)
+    if limit is not None:
+        questions = questions[:limit]
+
+    raw_records: list[dict[str, Any]] = []
+
+    for record in questions:
+        query = str(record.get("cau_hoi", "")).strip()
+        reference = str(record.get("answer", "")).strip()
+        if not query or not reference:
+            continue
+
+        while True:
+            try:
+                answer, sources, best_docs = ask_university_chatbot(
+                    query=query,
+                    retrieval_system=retrieval_system,
+                    top_k=top_k,
+                    backend=answer_backend,
+                    gemini_api_key=key_rotator.current_key if key_rotator else None,
+                    gemini_model=gemini_model,
+                    local_pipeline=local_pipeline,
+                    local_tokenizer=local_tokenizer,
+                    raise_on_error=True,
+                )
+                break
+            except Exception as exc:
+                _rotate_key_or_raise(key_rotator, exc, stage="answer-generation")
+
+        retrieved_contexts = [str(doc.get("content", "")) for doc in best_docs if doc.get("content")]
+        retrieved_context_ids = [normalize_id(doc.get("chunk_id", "")) for doc in best_docs if doc.get("chunk_id")]
+        reference_context_ids, reference_contexts = _reference_contexts_from_record(
+            record=record,
+            chunk_contents=retrieval_system.chunk_contents,
+        )
+
+        raw_records.append(
+            {
+                "stt": record.get("stt"),
+                "chu_de": record.get("chu_de", ""),
+                "user_input": query,
+                "response": answer,
+                "reference": reference,
+                "sources": sources,
+                "retrieved_context_ids": retrieved_context_ids,
+                "reference_context_ids": reference_context_ids,
+                "retrieved_contexts": retrieved_contexts,
+                "reference_contexts": reference_contexts,
+            }
+        )
+
+    if not raw_records:
+        raise ValueError("No valid evaluation samples were built from the questions dataset.")
+
+    return raw_records
+
+
 def evaluate_with_ragas(
     dataset: EvaluationDataset,
     gemini_api_key: str | Sequence[str] | None = None,
@@ -299,6 +379,26 @@ def _summary_from_details(details_df: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(summary_rows)
 
 
+def _raw_records_to_frame(raw_records: list[dict[str, Any]]) -> pd.DataFrame:
+    rows: list[dict[str, Any]] = []
+    for record in raw_records:
+        rows.append(
+            {
+                "stt": record.get("stt"),
+                "chu_de": record.get("chu_de", ""),
+                "user_input": record.get("user_input", ""),
+                "response": record.get("response", ""),
+                "reference": record.get("reference", ""),
+                "sources": " | ".join(record.get("sources", []) or []),
+                "retrieved_context_ids": " | ".join(record.get("retrieved_context_ids", []) or []),
+                "reference_context_ids": " | ".join(record.get("reference_context_ids", []) or []),
+                "retrieved_context_count": len(record.get("retrieved_contexts", []) or []),
+                "reference_context_count": len(record.get("reference_contexts", []) or []),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
 def save_ragas_reports(
     raw_records: list[dict[str, Any]],
     details_df: pd.DataFrame,
@@ -317,7 +417,16 @@ def save_ragas_reports(
         for record in raw_records:
             handle.write(json.dumps(record, ensure_ascii=False) + "\n")
 
-    details_df.to_csv(details_path, index=False, encoding="utf-8-sig")
+    raw_df = _raw_records_to_frame(raw_records)
+    if details_df.empty:
+        output_details_df = raw_df
+    else:
+        output_details_df = pd.concat(
+            [raw_df.reset_index(drop=True), details_df.reset_index(drop=True)],
+            axis=1,
+        )
+
+    output_details_df.to_csv(details_path, index=False, encoding="utf-8-sig")
     summary_df = _summary_from_details(details_df)
     summary_df.to_csv(summary_path, index=False, encoding="utf-8-sig")
     return summary_df

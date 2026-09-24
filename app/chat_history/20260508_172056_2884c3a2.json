@@ -1,0 +1,84 @@
+{
+  "session_id": "20260508_172056_2884c3a2",
+  "created_at": "2026-05-08T17:21:08",
+  "updated_at": "2026-05-08T17:22:03",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "phân loại học bổng trường bách khoa",
+      "created_at": "2026-05-08T17:21:08"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi chỉ hỗ trợ tra cứu Quy chế Đào tạo và Công tác Sinh viên tại Trường Đại học Kinh tế - Kỹ thuật Công nghiệp (UNETI).\n\nBạn có câu hỏi nào về học vụ, quy chế đào tạo, học phần, tốt nghiệp, học bổng hoặc các thủ tục của trường không?",
+      "created_at": "2026-05-08T17:21:08",
+      "sources": []
+    },
+    {
+      "role": "user",
+      "content": "điểm rèn luyện trường NEU",
+      "created_at": "2026-05-08T17:21:20"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi chỉ hỗ trợ tra cứu Quy chế Đào tạo và Công tác Sinh viên tại Trường Đại học Kinh tế - Kỹ thuật Công nghiệp (UNETI).\n\nBạn có câu hỏi nào về học vụ, quy chế đào tạo, học phần, tốt nghiệp, học bổng hoặc các thủ tục của trường không?",
+      "created_at": "2026-05-08T17:21:20",
+      "sources": []
+    },
+    {
+      "role": "user",
+      "content": "Các chứng chỉ tiếng Anh quốc tế nào được công nhận tương đương để xét chuẩn đầu ra tiếng Anh tại trường?",
+      "created_at": "2026-05-08T17:21:40"
+    },
+    {
+      "role": "assistant",
+      "content": "Các chứng chỉ tiếng Anh quốc tế được công nhận tương đương để xét chuẩn đầu ra tiếng Anh tại Trường Đại học Kinh tế - Kỹ thuật Công nghiệp như sau:\n\n1. Bằng cử nhân chuyên ngành tiếng Anh\n2. Chứng chỉ tiếng Anh quốc tế được cấp bởi các tổ chức:\n   - ETS (Hoa Kỳ)\n   - British Council (Anh)\n   - ESOL (Anh)\n   - IDP (Úc)\n\nNhững chứng chỉ này đều được công nhận tương đương để xét miễn học, miễn thi và công nhận chuẩn đầu ra tiếng Anh tại trường.",
+      "created_at": "2026-05-08T17:22:03",
+      "sources": [
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_31",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 9. Trách nhiệm của các đơn vị liên quan trong việc tổ chức dạy học môn tiếng Anh] ## Điều 9. Trách nhiệm của các đơn vị liên quan trong việc tổ chức dạy học môn tiếng Anh   1. Các Phòng, Trung tâm, Khoa"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_43",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT NAM (Theo Thông tư Số: 01/2014/TT -BGDĐT ngày 24/01/2014)] ## PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT N"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_44",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT NAM (Theo Thông tư Số: 01/2014/TT -BGDĐT ngày 24/01/2014)] - : Trung cấp, Các bậc: Bậc 3, Mô tả tổng quát: Có thể hiểu được các ý chính"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_45",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT NAM (Theo Thông tư Số: 01/2014/TT -BGDĐT ngày 24/01/2014)] - : Cao cấp, Các bậc: Bậc 5, Mô tả tổng quát: Có thể hiểu và nhận biết được "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_46",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2 : Mẫu đơn miễn học miễn thi] ## PHỤ LỤC 2 : Mẫu đơn miễn học miễn thi"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_47",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập -Tự do -Hạnh phúc] ## CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập -Tự do -Hạnh phúc"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_15",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 5. Chuẩn đầu ra tiếng Anh] ## Điều 5. Chuẩn đầu ra tiếng Anh   1. Đánh giá chuẩn đầu ra: Sinh viên được đánh giá bằng bài thi TOEIC quốc tế do Trường phối hợp với IIG Việt Nam tổ chức từ học kỳ 6/8 của khóa học; Chứng chỉ TOEIC quốc t"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_27",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 7. Công nhận tương đương] ## Điều 7. Công nhận tương đương   Các chứng chỉ/chứng nhận tiếng Anh quốc gia và quốc tế được công nhận tương đương để xét miễn học, miễn thi và công nhận chuẩn đầu ra tại trư"
+        ]
+      ]
+    }
+  ]
+}

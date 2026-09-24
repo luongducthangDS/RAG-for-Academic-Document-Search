@@ -1,0 +1,64 @@
+{
+  "session_id": "20260506_103728_baa73fc3",
+  "created_at": "2026-05-06T10:40:15",
+  "updated_at": "2026-05-06T10:41:22",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "Các mức phân loại kết quả rèn luyện của sinh viên là gì?",
+      "created_at": "2026-05-06T10:40:15"
+    },
+    {
+      "role": "assistant",
+      "content": "Các mức phân loại kết quả rèn luyện của sinh viên là:\n\n1. Xuất sắc\n2. Tốt\n3. Khá\n4. Trung bình (TBK)\n5. Yếu\n6. Kém",
+      "created_at": "2026-05-06T10:40:41",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_30",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] ## Điều 12. Phân loại kết quả rèn luyện   1. Kết quả rèn luyện được phân thành các loại: Xuất sắc, Tốt, Khá, Trung bình (TBK), Yếu và Kém. 2. Phân loại kết quả rèn luyện:   [DỮ"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_32",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gian sinh viên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 12. Phân loại kết quả rèn luyện] - TT: II, Điểm rèn luyện: Hệ Cao đẳng. - TT: 1, Điểm rèn luyện: Từ 90 đến 100 điểm, Phân loại RL: Đạt loại Xuất sắc. - TT: 2, Điểm rèn luyện: Từ 80 đến dưới 90 điểm, Phân loại "
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Khi có khiếu nại về điểm rèn luyện, sinh viên cần làm gì và ai có trách nhiệm giải quyết?",
+      "created_at": "2026-05-06T10:41:19"
+    },
+    {
+      "role": "assistant",
+      "content": "Sinh viên khi có khiếu nại về điểm rèn luyện cần thực hiện các bước sau:\n\n1. Gửi đơn khiếu nại về phòng Công tác Sinh viên.\n   \nAi có trách nhiệm giải quyết khiếu nại này là:\n\n- Trưởng phòng Công tác Sinh viên\n- Lãnh đạo khoa chuyên môn\n- Cố vấn học tập\n\nNhững người này sẽ phối hợp giải quyết và trả lời cho sinh viên theo quy định hiện hành.",
+      "created_at": "2026-05-06T10:41:22",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_37",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 14. Quy trình đánh giá kết quả rèn luyện] Khi nhận được đơn khiếu nại, Trưởng phòng Công tác Sinh viên, lãnh đạo khoa chuyên môn và CVHT có trách nhiệm phối hợp giải quyết và trả lời cho sinh viên theo quy địn"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_36",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 14. Quy trình đánh giá kết quả rèn luyện] 3. Cố vấn học tập có trách nhiệm báo cáo kết quả đã đánh giá của lớp sinh viên đến Hội đồng đánh giá kết quả rèn luyện cấp Khoa. Hội đồng đánh giá cấp Khoa họp xét, th"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_40",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 15. Hội đồng đánh giá kết quả rèn luyện] - Căn cứ vào Quy định hiện hành, trên cơ sở đề nghị của CVHT của lớp học, tiến hành xem xét, đánh giá kết quả rèn luyện của từng lớp, đề nghị Trưởng khoa công nhận. - S"
+        ]
+      ]
+    }
+  ]
+}

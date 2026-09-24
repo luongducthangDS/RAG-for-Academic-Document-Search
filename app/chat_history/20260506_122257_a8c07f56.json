@@ -1,0 +1,125 @@
+{
+  "session_id": "20260506_122257_a8c07f56",
+  "created_at": "2026-05-06T12:23:05",
+  "updated_at": "2026-05-06T12:24:40",
+  "metadata": {
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "chào bạn",
+      "created_at": "2026-05-06T12:23:05"
+    },
+    {
+      "role": "assistant",
+      "content": "Chào bạn. Bạn có thể hỏi về quy chế, học vụ, học phần, điều kiện tốt nghiệp hoặc chuẩn đầu ra.",
+      "created_at": "2026-05-06T12:23:05",
+      "sources": []
+    },
+    {
+      "role": "user",
+      "content": " Số tín chỉ tiếng Anh hệ đại học",
+      "created_at": "2026-05-06T12:24:05"
+    },
+    {
+      "role": "assistant",
+      "content": "Số tín chỉ tiếng Anh hệ đại học là 12 tín chỉ.",
+      "created_at": "2026-05-06T12:24:29",
+      "sources": [
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_13",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 3. Chương trình tiếng Anh toàn khóa] - STT: 2, Tên học phần: Tiếng Anh cơ bản 1, Số tín chỉ: 3, Tên giáo trình: LIFE A1-A2, Ghi chú: Học phần bắt buộc. Điều kiện tiên quyết: Đạt từ 5 điểm trở lên theo t"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_12",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 3. Chương trình tiếng Anh toàn khóa] ## Điều 3. Chương trình tiếng Anh toàn khóa   Chương trình tiếng Anh toàn khóa bao gồm:   - Các học phần bắt buộc: 09 tín chỉ đối với hệ cao đẳng, 12 tín chỉ đối với"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_15",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 3. Chương trình tiếng Anh toàn khóa] Bảng 2: Chương trình tiếng Anh toàn khóa (Dành cho hệ Đại học liên thông)   [DỮ LIỆU BẢNG QUY ĐỔI]: - STT: 1, Tên học phần: Tiếng Anh cơ bản 2, Số tín chỉ: 3, Tên gi"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_14",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 3. Chương trình tiếng Anh toàn khóa] - STT: 5, Tên học phần: Tiếng Anh cơ bản 4, Số tín chỉ: 3, Tên giáo trình: LIFE A2-B1, Ghi chú: Học phần bắt buộc. Điều kiện tiên quyết: Đã tham gia học học phần Tiế"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_30",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 1b - Chương trình tiếng Anh toàn khóa - Áp dụng cho sinh viên đại học chính quy các khóa tuyển sinh từ năm 2023 trở về sau (Khóa 17 trở về sau)] - STT: 4, Tên học phần: Tiếng Anh 3, Tên HP viết tắt: TA3, Số tín chỉ: 4, Điểm đầu vào"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_25",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 1a] ## Phụ lục 1a   Chương trình tiếng Anh toàn khóa - Áp dụng cho sinh viên đại học chính quy các khóa tuyển sinh từ năm 2022 trở về trước (Khóa 14 đến Khóa 16) (Ban hành kèm theo Quyết định số 853/QĐ-ĐHKTKTCN ngày 28/8/2023 của H"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_16",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 3. Chương trình tiếng Anh toàn khóa] - STT: 4, Tên học phần: Tiếng Anh tăng cường đầu ra 2, Số tín chỉ: 4, Tên giáo trình: LIFE A2-B1, Ghi chú: Học phần không bắt buộc, dành cho những sinh viên chưa đạt"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_29",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Phụ lục 1b - Chương trình tiếng Anh toàn khóa - Áp dụng cho sinh viên đại học chính quy các khóa tuyển sinh từ năm 2023 trở về sau (Khóa 17 trở về sau)] ### Chương trình tiếng Anh toàn khóa - Áp dụng cho sinh viên đại học chính quy các khó"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Điểm TOEIC tương đương B1",
+      "created_at": "2026-05-06T12:24:38"
+    },
+    {
+      "role": "assistant",
+      "content": "Điểm TOEIC tương đương với trình độ B1 theo Khung tham chiếu chung Châu Âu (CEFR) là khoảng 450 - 595 điểm cho cả Listening & Reading (LS+RD) và Speaking & Writing (SP+WR).",
+      "created_at": "2026-05-06T12:24:40",
+      "sources": [
+        [
+          "qd-853-2592023-20240826115209-e_chunk_81",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM - ĐƠN ĐỀ NGHỊ] Em xin trân trọng cảm ơn.   Xác nhận của người nhận đơn ................, ngày ..... tháng ..... năm ..... **Người làm đơn** (Ký và ghi rõ họ tên)   Phụ lục 6b: Mẫu Đơn đề nghị xét miễn k"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_71",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu] - Khung tham chiếu chung Châu Âu (CEFR): B1, TOEIC (1) LS+RD: 450 - 595, TOEIC (1) SP+WR: SP: 100 - 130<br/>WR: 90 - 120, TOEIC (2"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_72",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu - Ghi chú:] ### Ghi chú: *   TOEIC: Test of English for International Communication; *   TOEIC(1): Mức điểm áp dụng đối với các Khó"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_70",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu] - Khung tham chiếu chung Châu Âu (CEFR): B2, TOEIC (1) LS+RD: 600 - 845, TOEIC (1) SP+WR: SP: 100 - 130<br/>WR: 90 - 120, TOEIC (2"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_69",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu] - Khung tham chiếu chung Châu Âu (CEFR): C1, TOEIC (1) LS+RD: 850 - 905, TOEIC (1) SP+WR: SP: 140 - 160<br/>WR: 130 - 150, TOEIC ("
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_68",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu] ## Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu (Ban hành kèm theo Qu"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_80",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM - ĐƠN ĐỀ NGHỊ] ### ĐƠN ĐỀ NGHỊ Về việc xác nhận hủy học phần Tiếng Anh   Kính gửi: - Ban Giám hiệu Trường Đại học KT – KT Công nghiệp; - Phòng Đào tạo, Khoa Ngoại ngữ.   Họ và tên: ....................."
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_67",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Bảng tham chiếu quy đổi chứng chỉ tiếng Anh TOEIC quốc tế tương đương theo Khung tham chiếu chung Châu Âu] # Phụ lục 4c"
+        ]
+      ]
+    }
+  ]
+}

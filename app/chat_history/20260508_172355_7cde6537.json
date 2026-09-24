@@ -1,0 +1,399 @@
+{
+  "session_id": "20260508_172355_7cde6537",
+  "created_at": "2026-05-08T17:24:12",
+  "updated_at": "2026-05-08T17:31:50",
+  "metadata": {
+    "client_ip": "2405:4803:ff72:79e0:5447:e2c5:104a:3401",
+    "forwarded_for": "2405:4803:ff72:79e0:5447:e2c5:104a:3401",
+    "chat_mode": "Qwen + Truy xuất tài liệu"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "xin chào",
+      "created_at": "2026-05-08T17:24:12"
+    },
+    {
+      "role": "assistant",
+      "content": "Chào bạn! Bạn có thể hỏi về quy chế đào tạo, công tác sinh viên, học phần, thủ tục học vụ hoặc chuẩn đầu ra tại UNETI.",
+      "created_at": "2026-05-08T17:24:12",
+      "sources": []
+    },
+    {
+      "role": "user",
+      "content": "tôi muốn hỏi chuẩn đầu ra tiếng anh hết hạn khi nào",
+      "created_at": "2026-05-08T17:24:46"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại. Tuy nhiên, thông tin về thời hạn của chuẩn đầu ra tiếng Anh có thể được tìm thấy trong Phụ lục 2 của Quy định về quy định về kiểm tra và chứng chỉ ngoại ngữ, được công bố ngày 20/10/2018. Để có thông tin chính xác nhất, bạn nên liên hệ với Phòng Đào tạo để được hướng dẫn cụ thể hơn.",
+      "created_at": "2026-05-08T17:24:48",
+      "sources": [
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_31",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 9. Trách nhiệm của các đơn vị liên quan trong việc tổ chức dạy học môn tiếng Anh] ## Điều 9. Trách nhiệm của các đơn vị liên quan trong việc tổ chức dạy học môn tiếng Anh   1. Các Phòng, Trung tâm, Khoa"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_43",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT NAM (Theo Thông tư Số: 01/2014/TT -BGDĐT ngày 24/01/2014)] ## PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT N"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_44",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT NAM (Theo Thông tư Số: 01/2014/TT -BGDĐT ngày 24/01/2014)] - : Trung cấp, Các bậc: Bậc 3, Mô tả tổng quát: Có thể hiểu được các ý chính"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_45",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2: YÊU CẦU ĐỐI VỚI KHUNG NĂNG LỰC NGOẠI NGỮ 6 BẬC DÙNG CHO VIỆT NAM (Theo Thông tư Số: 01/2014/TT -BGDĐT ngày 24/01/2014)] - : Cao cấp, Các bậc: Bậc 5, Mô tả tổng quát: Có thể hiểu và nhận biết được "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_46",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: PHỤ LỤC 2 : Mẫu đơn miễn học miễn thi] ## PHỤ LỤC 2 : Mẫu đơn miễn học miễn thi"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_47",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập -Tự do -Hạnh phúc] ## CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập -Tự do -Hạnh phúc"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_9",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 2. Giải thích từ ngữ] ## Điều 2. Giải thích từ ngữ 1. TOEIC Placement Test Online: Bài thi TOEIC trực tuyến được tổ chức thi 3 lần/1 khóa học (không có phiếu điểm). a) Lần thi thứ 1: Dùng để xếp lớp đầu vào và xếp lớp học vượt các học"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_22",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] ## 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi   Sinh viên thỏa mãn một trong các điều kiện sau đây, khi có đơn đề nghị, sẽ được xem"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Những tiêu chí nào dùng để xác định sinh viên đã đạt chuẩn đầu ra?",
+      "created_at": "2026-05-08T17:25:51"
+    },
+    {
+      "role": "assistant",
+      "content": "Để xác định sinh viên đã đạt chuẩn đầu ra, có hai điều kiện chính như sau:\n\n1. **Điểm học tập**:\n   - Sinh viên phải đạt điểm trung bình chung học tập của học kỳ xét học bổng từ 2.5 trở lên theo thang điểm 4 hoặc từ 7.0 trở lên theo thang điểm 10.\n   - Sinh viên cần đạt loại Khá trở lên theo quy chế đào tạo đại học hiện hành.\n\n2. **Kết quả rèn luyện**:\n   - Sinh viên phải đạt loại Khá trở lên theo quy định hiện hành về đánh giá kết quả rèn luyện đối với sinh viên.\n\nNgoài ra, sinh viên cần đáp ứng một trong các điều kiện sau để được công nhận đạt chuẩn đầu ra tiếng Anh:\n\na) Có bằng cử nhân, cao đẳng, đại học ngành ngôn ngữ Anh.\nb) Có một trong những chứng chỉ tiếng Anh quốc tế tối thiểu đạt mức tương đương Bậc 3/6 trở lên theo Khung năng lực ngoại ngữ 6 bậc.\nc) Có chứng chỉ ngoại ngữ tiếng Anh tối thiểu đạt bậc 3 trở lên theo Khung năng lực ngoại ngữ 6 bậc được quy định tại Thông tư số 01/2014/TT-BGDĐT.\nd) Riêng đối với chứng chỉ TOEIC quốc tế, sinh viên khóa 14 đạt từ 400 điểm trở lên.\n\nNhư vậy, sinh viên cần đáp ứng cả hai điều kiện về điểm học tập và rèn luyện, cùng với một trong các điều kiện về tiếng Anh để được công nhận đạt chuẩn đầu ra.",
+      "created_at": "2026-05-08T17:25:57",
+      "sources": [
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_13",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 5. Đánh giá về ý thức và kết quả chấp hành nội quy, quy chế, quy định trong nhà trường] ## Điều 5. Đánh giá về ý thức và kết quả chấp hành nội quy, quy chế, quy định trong nhà trường   1. Các tiêu chí để xác đ"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_76",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 2. Quy trình xét:] ### 2. Quy trình xét: Bước 1: Sinh viên đủ điều kiện làm đơn đề nghị theo mẫu ở phụ lục 6a hoặc 6b kèm theo bản sao công chứng bằng tốt nghiệp hoặc bản sao chứng chỉ ngoại ngữ được cấp theo Khung năng lực n"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_12",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Điều 2. Tiêu chuẩn xét, cấp học bổng khuyến khích học tập] ## Điều 2. Tiêu chuẩn xét, cấp học bổng khuyến khích học tập   Sinh viên có kết quả học tập, rèn l"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_15",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 5. Chuẩn đầu ra tiếng Anh] ## Điều 5. Chuẩn đầu ra tiếng Anh   1. Đánh giá chuẩn đầu ra: Sinh viên được đánh giá bằng bài thi TOEIC quốc tế do Trường phối hợp với IIG Việt Nam tổ chức từ học kỳ 6/8 của khóa học; Chứng chỉ TOEIC quốc t"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_33",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 11. Điều khoản thi hành:] ## Điều 11. Điều khoản thi hành:   1. Quy định áp dụng từ khóa tuyển sinh năm 2017 trở về sau 2. Đối với khóa tuyển sinh từ năm 2016 trở về trước: Sinh viên đạt chuẩn đầu ra ti"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_24",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: Bước 1: Chuẩn bị cơ sở dữ liệu] ## Bước 1: Chuẩn bị cơ sở dữ liệu   Phòng Công tác Sinh viên phối hợp với Phòng Đào tạo, Trung tâm Khảo thí thực hiện: xét 2 "
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_77",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 2. Quy trình xét:] Bước 3: Phòng Khảo thí & ĐBCL tổng hợp danh sách sinh viên, trình Hiệu trưởng ký công văn đề nghị gửi đến đơn vị cấp văn bằng, chứng chỉ để kiểm tra xác minh tính pháp lý của chứng chỉ, văn bằng sinh viên đ"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_16",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: QUY ĐỊNH - Điều 5. Chuẩn đầu ra tiếng Anh] d) Riêng đối với chứng chỉ TOEIC quốc tế sinh viên khóa 14 đạt từ 400 điểm trở lên; e) Các trường hợp đặc biệt khác do Hiệu trưởng xem xét quyết định theo đề xuất của Phòng Đào tạo và các đơn vị có liên quan"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Sinh viên có thể nộp chứng chỉ bên ngoài không? Điều kiện chứng chỉ hợp lệ?",
+      "created_at": "2026-05-08T17:26:20"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định nào về vấn đề này trong hệ thống dữ liệu hiện tại. Tuy nhiên, dưới đây là thông tin liên quan mà tôi có thể cung cấp:\n\n1. **Chứng chỉ MOS**: Sinh viên theo học chương trình chất lượng cần đạt 2 trong 3 chứng chỉ MOS (Microsoft Office Specialist), hoặc có thể chọn đạt 1 trong các chứng chỉ Word và Excel hoặc Powerpoint và Excel. \n\n2. **Chứng chỉ ngoại ngữ**: Sinh viên có thể nộp chứng chỉ ngoại ngữ quốc tế hoặc theo Khung năng lực ngoại ngữ 6 bậc dùng cho Việt Nam để được xét quy đổi. Sinh viên cần đảm bảo rằng chứng chỉ đã được cấp bởi tổ chức được phép và còn thời hạn.\n\n3. **Thủ tục nộp chứng chỉ**: Sinh viên cần nộp đơn đề nghị và chứng chỉ theo mẫu đã cung cấp, kèm theo bản sao công chứng bằng tốt nghiệp hoặc chứng chỉ ngoại ngữ. Thí sinh cần xuất trình bản gốc để kiểm tra, đối chiếu.\n\n4. **Thời gian nộp đơn**: Thí sinh cần nộp đơn trước khi bắt đầu học kỳ mới, với thời điểm nộp không quá 2 tuần và sau 1 tuần tính từ thời điểm bắt đầu học kỳ mới.\n\nNếu cần thêm thông tin, bạn có thể liên hệ Phòng Chính trị và Công tác sinh viên (phòng A...).",
+      "created_at": "2026-05-08T17:26:25",
+      "sources": [
+        [
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e_chunk_15",
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e.md",
+          "[Tài liệu: qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e | Mục: Điều 2. Chuẩn đầu ra tin học] -   b) Có một trong các chứng chỉ tin học quốc tế: IC3 (The Internet and Computing Core Certification), MOS (Microsoft Office Specialist), ICDL (International Computer Driving Licence) phần cơ bản"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_76",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 2. Quy trình xét:] ### 2. Quy trình xét: Bước 1: Sinh viên đủ điều kiện làm đơn đề nghị theo mẫu ở phụ lục 6a hoặc 6b kèm theo bản sao công chứng bằng tốt nghiệp hoặc bản sao chứng chỉ ngoại ngữ được cấp theo Khung năng lực n"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_23",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] 2. Thủ tục xét miễn học, miễn thi và chuyển điểm quy đổi - a. Sinh viên thỏa mãn các điều kiện về miễn học, miễn thi thực hiện các thủ tục sau: - N"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_22",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi] ## 1. Điều kiện xét miễn học, miễn thi và chuyển điểm quy đổi   Sinh viên thỏa mãn một trong các điều kiện sau đây, khi có đơn đề nghị, sẽ được xem"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_25",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] - c. Có chứng chỉ chứng nhận năng lực Tiếng Anh đạt mức tương đương trình độ bậc 2 (đối với hệ cao đẳng) và bậc 3 (đối với hệ đại học) t"
+        ],
+        [
+          "qd-853-2592023-20240826115209-e_chunk_74",
+          "qd-853-2592023-20240826115209-e.md",
+          "[Tài liệu: qd-853-2592023-20240826115209-e | Mục: Phụ lục 4c - Phụ lục 5 - 1. Điều kiện xét:] ### 1. Điều kiện xét: a) Sinh viên có bằng cử nhân cao đẳng, đại học ngành ngôn ngữ Anh trở lên được xét miễn kiểm tra tiếng Anh đầu vào, được quy đổi điểm 10 tất cả các học phần tiếng Anh bắt buộc trong ch"
+        ],
+        [
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e_chunk_14",
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e.md",
+          "[Tài liệu: qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e | Mục: Điều 2. Chuẩn đầu ra tin học] ## Điều 2. Chuẩn đầu ra tin học   1.  Sinh viên theo học chương trình đào tạo trình độ đại học không bao gồm sinh viên thuộc khoản 4 Điều 1 Quy định này, được công nhận đạt chuẩn đầu ra tin học nế"
+        ],
+        [
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e_chunk_16",
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e.md",
+          "[Tài liệu: qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e | Mục: Điều 2. Chuẩn đầu ra tin học] 3.  Các chương trình đào tạo đặc thù khác có thể quy định chuẩn đầu ra tin học riêng (nếu có) nhưng không được thấp hơn quy định trên."
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Tiêu chí đánh giá khóa luận gồm những phần nào?",
+      "created_at": "2026-05-08T17:28:13"
+    },
+    {
+      "role": "assistant",
+      "content": "Tiêu chí đánh giá Khóa luận tốt nghiệp gồm các phần sau:\n\n- **Nội dung và hình thức KLTN có đáp ứng các quy định của Trường và Khoa**\n- **Mức độ hoàn thành về nội dung chuyên môn và khoa học cũng như về phương pháp nghiên cứu có gì mới, mức độ sáng tạo**\n- **Về nguồn số liệu phải có nguồn gốc rõ ràng, được trích dẫn một cách hợp lý**\n- **Triển vọng của đề tài**\n- **Khả năng và bản lĩnh xử lý và giải quyết vấn đề, kết quả phản hồi câu hỏi của sinh viên trong quá trình đánh giá**\n\nNgoài ra, khi đánh giá, mỗi người chấm sẽ ghi điểm theo thang 10, làm tròn đến một chữ số thập phân vào phiếu đánh giá (theo mẫu ĐT-KLTN-05). Thời gian nộp kết quả chấm là sau 14 ngày kể từ khi kết thúc thời gian làm KLTN.",
+      "created_at": "2026-05-08T17:28:16",
+      "sources": [
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_7",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Chương I: NHỮNG QUY ĐỊNH CHUNG - Điều 2. Thời gian tổ chức thực hiện và đánh giá khoá luận tốt nghiệp] ### Điều 2. Thờ"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_21",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Danh mục các chữ viết tắt - 9. Phần nội dung chính của KLTN:] ### 9. Phần nội dung chính của KLTN:   *   Phần này nhằm"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_38",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 14: Nội dung đánh giá KLTN] ## Điều 14: Nội dung đánh giá KLTN   1.  Theo hình thức chấm KLTN gồm: a) Nội dung và"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_39",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 14: Nội dung đánh giá KLTN] c) Về nguồn số liệu phải có nguồn gốc rõ ràng, được trích dẫn một cách hợp lý. d) Khả"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_6",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Chương I: NHỮNG QUY ĐỊNH CHUNG - Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng] ## Chương I: NHỮNG QUY ĐỊNH CHUNG   "
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_35",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 12. Điều kiện tổ chức và quy trình đánh giá KLTN: - 2. Theo hình thức lập hội đồng đánh giá KLTN: Theo thứ tự như"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_5",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH] # QUY ĐỊNH   Về việc hướng dẫn và đánh giá khoá luận tốt nghiệp đối với sinh viên đại học chính quy đào tạo theo hệ thố"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_22",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Danh mục các chữ viết tắt - 9. Phần nội dung chính của KLTN:] *   Trình bày cách làm để đạt được các dữ liệu (nội dung"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Tiêu chí xét học bổng dựa vào GPA hay cả điểm rèn luyện?",
+      "created_at": "2026-05-08T17:28:30"
+    },
+    {
+      "role": "assistant",
+      "content": "Căn cứ vào tài liệu tham khảo, tiêu chí xét học bổng của Trường Đại học Kinh tế - Kỹ thuật Công nghiệp được xác định dựa trên cả điểm trung bình cộng (GPA) học tập và điểm rèn luyện của sinh viên. Theo tài liệu, học bổng được chia thành 3 loại dựa trên các tiêu chí sau:\n\n- Điểm trung bình cộng học tập (Đối chiếu và chuyển sang thang điểm 10 để xét cấp học bổng):\n  - Xuất sắc: Đạt điểm từ 3,60 đến 4,00\n  - Giỏi: Đạt điểm từ 3,20 đến 3,59\n  - Khá: Đạt điểm từ 2,50 đến 3,19\n\n- Điểm rèn luyện:\n  - Xuất sắc: Đạt điểm rèn luyện loại Xuất sắc\n  - Giỏi: Đạt điểm rèn luyện loại Tốt trở lên\n  - Khá: Đạt điểm rèn luyện loại Khá trở lên\n\nVậy, để được xét học bổng, sinh viên cần đáp ứng cả tiêu chí về điểm GPA và điểm rèn luyện.",
+      "created_at": "2026-05-08T17:28:34",
+      "sources": [
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_14",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] ## 1. Phân loại học bổng KKHT:   Căn cứ vào các quy định hiện hành và điều kiện xét học bổng khuyến khích học tập, học bổng KKHT"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_30",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 6. Đối với sinh viên khuyết tật, tàn tật, mồ côi cả cha lẫn mẹ hoặc hoàn cảnh gia đình đặc biệt khó khăn có xác nhận của địa phương theo quy định đối với những hoạt động rèn luyện kh"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_9",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 2. Nguyên tắc đánh giá kết quả rèn luyện của người học] ## Điều 2. Nguyên tắc đánh giá kết quả rèn luyện của người học   1. Thực hiện nghiêm túc quy trình và các tiêu chí đánh giá được quy định tại quy chế này"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_12",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 4. Đánh giá về ý thức học tập] ## Điều 4. Đánh giá về ý thức học tập   1. Các tiêu chí để xác định điểm đánh giá: - a) Ý thức và thái độ trong học tập; - b) Ý thức và thái độ tham gia các câu lạc bộ học thuật,"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_16",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 9. Điểm rèn luyện mặc định của sinh viên] ## Điều 9. Điểm rèn luyện mặc định của sinh viên   Căn cứ vào điều kiện thực tế của Nhà trường khi sử dụng phần mềm vào quản lý, để tạo mọi điều kiện thuận lợi cho sin"
+        ],
+        [
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp_chunk_15",
+          "5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp.md",
+          "[Tài liệu: 5.QĐ-748-20.10.2018.-Quy-định-về-học-bổng-khuyến-khích-học-tập-đối-với-sinh-viên-Trường-Đại-học-Kinh-tế-Kỹ-thuật-Công-nghiệp | Mục: 1. Phân loại học bổng KKHT:] Việc xét, cấp học bổng KKHT cho sinh viên được xác định dựa trên số lượng xuất học bổng KKHT cho từng địa điểm học tập (cơ sở NĐ"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_29",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] ## Điều 13. Phân loại để đánh giá   1. Trong thời gian sinh viên bị kỷ luật mức khiển trách, khi đánh giá kết quả điểm rèn luyện không vượt quá loại khá. 2. Trong thời gian sinh viên"
+        ],
+        [
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên_chunk_31",
+          "4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên.md",
+          "[Tài liệu: 4.-QD-747-20.10.2018.-Quy-chế-đánh-giá-điểm-rèn-luyện-của-sinh-viên | Mục: Điều 13. Phân loại để đánh giá] 9. Đối với sinh viên chuyển trường được sự đồng ý của Hiệu trưởng hai cơ sở giáo dục thì được bảo lưu kết quả rèn luyện ở trường cũ khi học tại Trường mới và tiếp tục được đánh giá k"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Thời hạn hoàn thành chuẩn đầu ra tin học trước khi tốt nghiệp là khi nào?",
+      "created_at": "2026-05-08T17:29:21"
+    },
+    {
+      "role": "assistant",
+      "content": "Xin lỗi, tôi không tìm thấy quy định cụ thể về thời hạn hoàn thành chuẩn đầu ra tin học trước khi tốt nghiệp trong hệ thống dữ liệu hiện tại. Bạn nên liên hệ Phòng Đào tạo để xác nhận thông tin chính xác.",
+      "created_at": "2026-05-08T17:29:22",
+      "sources": [
+        [
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e_chunk_21",
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e.md",
+          "[Tài liệu: qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e | Mục: Điều 4. Quy đổi điểm học phần và miễn chuẩn đầu ra tin học] 2.  Sinh viên được xét miễn chuẩn đầu ra tin học nếu thuộc một trong các trường hợp sau. -   a) Có bằng tốt nghiệp đại học, cao đẳng hoặc trung cấp ngành Máy tính và "
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_25",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] - c. Có chứng chỉ chứng nhận năng lực Tiếng Anh đạt mức tương đương trình độ bậc 2 (đối với hệ cao đẳng) và bậc 3 (đối với hệ đại học) t"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_10",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 2. Giải thích từ ngữ] ## Điều 2. Giải thích từ ngữ   Trong Quy định này, các từ ngữ dưới đây được hiểu như sau:   Chuẩn đầu ra ngoại ngữ áp dụng trong quy định này là chuẩn đầu ra tiếng Anh   Chương trì"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_24",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] ## Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp   1. Nhà trường tổ chức kiểm tra, đánh giá chuẩn đầu ra ngoại n"
+        ],
+        [
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu_chunk_26",
+          "03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu.md",
+          "[Tài liệu: 03.-Bản-chuẩn-QD-740.-20.10.2018-Quy-dinh-ve-hoc-kiem-tra-va-CĐR-ngoai-ngu | Mục: Điều 6. Kiểm tra và công nhận chuẩn đầu ra (tiếng Anh) khi tốt nghiệp] - Đăng ký học thêm học phần 'Tiếng Anh tăng cường đầu ra' trên hệ thống phần mềm của nhà trường như các môn học khác và dự kiểm tra lại "
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_15",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 7. Quy định về thời gian nộp, khối lượng và hình thức trình bày KLTN:] ## Điều 7. Quy định về thời gian nộp, khối"
+        ],
+        [
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e_chunk_20",
+          "qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e.md",
+          "[Tài liệu: qd670-ban-hanh-quy-dinh-ve-cdr-tin-hoc-20250915082744-e | Mục: Điều 4. Quy đổi điểm học phần và miễn chuẩn đầu ra tin học] ## Điều 4. Quy đổi điểm học phần và miễn chuẩn đầu ra tin học   1.  Sinh viên đang theo học chương trình chất lượng trình độ đại học các khóa tuyển sinh từ năm 2020 c"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_16",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 7. Quy định về thời gian nộp, khối lượng và hình thức trình bày KLTN:] * Font chữ: Time New Roman, cỡ chữ 14. * C"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "Tiêu chí đánh giá khóa luận gồm những phần nào?",
+      "created_at": "2026-05-08T17:29:33"
+    },
+    {
+      "role": "assistant",
+      "content": "Tiêu chí đánh giá khóa luận gồm những phần sau:\n\n1. **Nội dung và hình thức KLTN có đáp ứng các quy định của Trường và Khoa.**\n2. **Mức độ hoàn thành về nội dung chuyên môn và khoa học.**\n3. **Mức độ sáng tạo của đề tài.**\n4. **Sự mới mẻ trong phương pháp nghiên cứu.**\n5. **Nguồn số liệu rõ ràng, được trích dẫn hợp lý.**\n6. **Triển vọng của đề tài.**\n\nNgoài ra, mỗi người chấm sẽ đánh giá:\n\n- **Khả năng và bản lĩnh xử lý và giải quyết vấn đề.**\n- **Kết quả phản ứng lời hỏi của sinh viên trong quá trình đánh giá.**",
+      "created_at": "2026-05-08T17:29:35",
+      "sources": [
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_7",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Chương I: NHỮNG QUY ĐỊNH CHUNG - Điều 2. Thời gian tổ chức thực hiện và đánh giá khoá luận tốt nghiệp] ### Điều 2. Thờ"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_21",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Danh mục các chữ viết tắt - 9. Phần nội dung chính của KLTN:] ### 9. Phần nội dung chính của KLTN:   *   Phần này nhằm"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_38",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 14: Nội dung đánh giá KLTN] ## Điều 14: Nội dung đánh giá KLTN   1.  Theo hình thức chấm KLTN gồm: a) Nội dung và"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_39",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 14: Nội dung đánh giá KLTN] c) Về nguồn số liệu phải có nguồn gốc rõ ràng, được trích dẫn một cách hợp lý. d) Khả"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_6",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Chương I: NHỮNG QUY ĐỊNH CHUNG - Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng] ## Chương I: NHỮNG QUY ĐỊNH CHUNG   "
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_35",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Điều 12. Điều kiện tổ chức và quy trình đánh giá KLTN: - 2. Theo hình thức lập hội đồng đánh giá KLTN: Theo thứ tự như"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_5",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH] # QUY ĐỊNH   Về việc hướng dẫn và đánh giá khoá luận tốt nghiệp đối với sinh viên đại học chính quy đào tạo theo hệ thố"
+        ],
+        [
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi_chunk_22",
+          "14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi.md",
+          "[Tài liệu: 14.-QD-828-Qui-dinh-ve-viec-huong-dan-va-danh-gia-khoa-luan-tot-nghiep-doi-voi-sinh-vien-dai-hoc-chinh-quy-dao-tao-theo-he-thong-tin-chi.1-đã-chuyển-đổi | Mục: QUY ĐỊNH - Danh mục các chữ viết tắt - 9. Phần nội dung chính của KLTN:] *   Trình bày cách làm để đạt được các dữ liệu (nội dung"
+        ]
+      ]
+    },
+    {
+      "role": "user",
+      "content": "tiêu chí đánh giá học bổng trường đại học bách khoa hà nội ",
+      "created_at": "2026-05-08T17:31:50"
+    }
+  ]
+}{
+      "role": "assistant",
+      "content": "Xin lỗi, tôi chỉ hỗ trợ tra cứu Quy chế Đào tạo và Công tác Sinh viên tại Trường Đại học Kinh tế - Kỹ thuật Công nghiệp (UNETI).\n\nBạn có câu hỏi nào về học vụ, quy chế đào tạo, học phần, tốt nghiệp, học bổng hoặc các thủ tục của trường không?",
+      "created_at": "2026-05-08T17:31:50",
+      "sources": []
+    }
+  ]
+}
