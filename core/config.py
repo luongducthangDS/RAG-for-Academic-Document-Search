@@ -19,6 +19,8 @@ CHUNK_ANALYSIS_PATH = DATA_DIR / "chunk_analysis.json"
 RAGAS_SAMPLES_PATH = DATA_DIR / "ragas_evaluation_samples.jsonl"
 RAGAS_DETAILS_PATH = DATA_DIR / "ragas_evaluation_details.csv"
 RAGAS_SUMMARY_PATH = DATA_DIR / "ragas_evaluation_summary.csv"
+RAGAS_ERROR_ANALYSIS_CSV_PATH = DATA_DIR / "ragas_error_analysis.csv"
+RAGAS_ERROR_ANALYSIS_MD_PATH = DATA_DIR / "ragas_error_analysis.md"
 
 DEFAULT_CHROMA_COLLECTION = os.getenv("CHROMA_COLLECTION", "quy_che_dai_hoc")
 DEFAULT_EMBEDDING_MODEL = os.getenv("EMBEDDING_MODEL", "BAAI/bge-m3")

@@ -102,7 +102,6 @@ giữ nguyên thuật ngữ chuyên ngành (tín chỉ, học phần, quy chế,
 QUY TẮC:
 - Chỉ trả về câu truy vấn đã viết lại, KHÔNG giải thích, KHÔNG thêm nội dung khác.
 - Giữ nguyên ngôn ngữ tiếng Việt.
-- Tối đa 30 từ.
 - Nếu câu hỏi đã rõ ràng, giữ nguyên.
 
 Ví dụ:
